@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin CRM | Pépinière Oasis Zagora — Omar (0635676716)</title>
+  <link rel="icon" type="image/png" href="assets/images/logo/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            oasis: { 950: '#04140D', 900: '#0A2E20', 800: '#124632', 700: '#1B6045' },
+            sahara: { 400: '#E7C882', 500: '#C89B54', 600: '#9F7430' },
+          },
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'Cairo', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen antialiased">
+
+  <!-- PIN LOCK OVERLAY -->
+  <div id="pin-overlay" class="fixed inset-0 z-50 bg-oasis-950/95 backdrop-blur-xl flex items-center justify-center p-4">
+    <div class="w-full max-w-sm rounded-3xl bg-slate-900 border border-sahara-500/30 p-7 text-center shadow-2xl">
+      <img src="assets/images/logo/logo_opt.png" alt="Oasis Zagora" class="w-16 h-16 mx-auto rounded-2xl bg-white p-1.5 mb-4" />
+      <h1 class="text-xl font-extrabold text-white">Oasis Zagora — Espace Omar</h1>
+      <p class="text-xs text-slate-400 mt-1 mb-6">Code PIN par défaut : <span class="text-sahara-400 font-bold">0635</span></p>
+      <form id="pin-form" class="space-y-3">
+        <input id="pin-input" type="password" inputmode="numeric" maxlength="8" placeholder="••••" class="w-full text-center text-2xl tracking-[0.4em] py-3 rounded-xl bg-slate-950 border border-slate-700 text-white focus:outline-none focus:border-sahara-500" />
+        <button type="submit" class="w-full py-3.5 rounded-xl bg-sahara-500 text-oasis-950 font-extrabold hover:bg-sahara-400 transition">Accéder au Dashboard</button>
+        <div id="pin-err" class="text-xs text-rose-400 hidden">Code PIN incorrect</div>
+      </form>
+    </div>
+  </div>
+
+  <!-- TOP HEADER -->
+  <header class="border-b border-slate-800 bg-slate-900/80 backdrop-blur-md sticky top-0 z-30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <img src="assets/images/logo/logo_opt.png" alt="Oasis Zagora" class="w-9 h-9 rounded-lg bg-white p-0.5" />
+        <div>
+          <div class="font-extrabold text-sm sm:text-base text-white">Oasis Zagora CRM</div>
+          <div class="text-[11px] text-sahara-400" id="sync-badge">Mode: Stockage Local + Sync prêt</div>
+        </div>
+      </div>
+      <div class="flex items-center gap-2">
+        <a href="index.html" class="px-3 py-1.5 rounded-lg bg-slate-800 text-xs font-bold hover:bg-slate-700">Site AR</a>
+        <a href="fr.html" class="px-3 py-1.5 rounded-lg bg-slate-800 text-xs font-bold hover:bg-slate-700">Site FR</a>
+        <button onclick="openSettings()" class="px-3 py-1.5 rounded-lg bg-sahara-500/20 text-sahara-400 border border-sahara-500/40 text-xs font-bold hover:bg-sahara-500 hover:text-oasis-950 transition">⚙ Google Sheets / Supabase</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
+    <!-- KPI CARDS -->
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="rounded-2xl bg-slate-900 border border-slate-800 p-5">
+        <div class="text-xs text-slate-400 font-semibold">Total Demandes</div>
+        <div id="kpi-total" class="text-3xl font-extrabold text-white mt-1">0</div>
+      </div>
+      <div class="rounded-2xl bg-slate-900 border border-slate-800 p-5">
+        <div class="text-xs text-slate-400 font-semibold">Nouveaux Leads</div>
+        <div id="kpi-new" class="text-3xl font-extrabold text-amber-400 mt-1">0</div>
+      </div>
+      <div class="rounded-2xl bg-slate-900 border border-slate-800 p-5">
+        <div class="text-xs text-slate-400 font-semibold">Confirmés / Plantés</div>
+        <div id="kpi-won" class="text-3xl font-extrabold text-emerald-400 mt-1">0</div>
+      </div>
+      <div class="rounded-2xl bg-slate-900 border border-slate-800 p-5">
+        <div class="text-xs text-slate-400 font-semibold">Volume Devis (MAD)</div>
+        <div id="kpi-rev" class="text-3xl font-extrabold text-sahara-400 mt-1">0 DH</div>
+      </div>
+    </div>
+
+    <!-- TOOLBAR -->
+    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-slate-900 border border-slate-800 rounded-2xl p-4">
+      <div class="flex flex-wrap items-center gap-2.5 flex-1">
+        <input id="search-input" type="text" placeholder="Rechercher nom, ville, téléphone..." class="px-3.5 py-2 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white w-full sm:w-64 focus:outline-none focus:border-sahara-500" />
+        <select id="status-filter" class="px-3.5 py-2 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+          <option value="all">Tous les statuts</option>
+          <option value="Nouveau">Nouveau</option>
+          <option value="Contacté">Contacté</option>
+          <option value="Devis envoyé">Devis envoyé</option>
+          <option value="Confirmé">Confirmé</option>
+          <option value="Planté">Planté</option>
+        </select>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <button onclick="openAddLead()" class="px-4 py-2 rounded-xl bg-emerald-600 text-white text-xs font-extrabold hover:bg-emerald-500 transition">+ Ajouter Client</button>
+        <button onclick="exportCSV()" class="px-4 py-2 rounded-xl bg-slate-800 text-slate-200 text-xs font-bold hover:bg-slate-700 transition">⬇ Export CSV / Excel</button>
+        <button onclick="loadLeads()" class="px-4 py-2 rounded-xl bg-slate-800 text-slate-200 text-xs font-bold hover:bg-slate-700 transition">↻ Actualiser</button>
+      </div>
+    </div>
+
+    <!-- LEADS TABLE -->
+    <div class="rounded-2xl bg-slate-900 border border-slate-800 overflow-hidden">
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-sm">
+          <thead class="bg-slate-950/70 text-slate-400 text-xs uppercase border-b border-slate-800">
+            <tr>
+              <th class="px-4 py-3.5">Client &amp; Date</th>
+              <th class="px-4 py-3.5">Ville</th>
+              <th class="px-4 py-3.5">Service &amp; Surface</th>
+              <th class="px-4 py-3.5">Montant (MAD)</th>
+              <th class="px-4 py-3.5">Statut</th>
+              <th class="px-4 py-3.5 text-right">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="leads-tbody" class="divide-y divide-slate-800/80">
+            <tr><td colspan="6" class="px-4 py-10 text-center text-slate-500">Chargement...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <!-- ADD LEAD MODAL -->
+  <div id="add-modal" class="fixed inset-0 z-40 bg-black/70 backdrop-blur-sm hidden items-center justify-center p-4">
+    <div class="w-full max-w-md rounded-3xl bg-slate-900 border border-slate-700 p-6 space-y-4">
+      <div class="flex items-center justify-between">
+        <h2 class="font-bold text-lg text-white">Nouveau Client (Téléphone / Visite)</h2>
+        <button onclick="closeAddLead()" class="text-slate-400 hover:text-white">✕</button>
+      </div>
+      <form id="add-lead-form" class="space-y-3">
+        <input id="m-name" required placeholder="Nom complet" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm" />
+        <input id="m-phone" placeholder="Téléphone (ex: 06...)" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm" />
+        <input id="m-city" placeholder="Ville (Had Soualem, Bouskoura...)" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm" />
+        <input id="m-service" placeholder="Service / Plantes demandées" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm" />
+        <input id="m-size" placeholder="Surface / Quantité" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm" />
+        <button type="submit" class="w-full py-3 rounded-xl bg-sahara-500 text-oasis-950 font-extrabold text-sm">Enregistrer &amp; Synchroniser</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- SETTINGS MODAL (GOOGLE SHEETS + SUPABASE) -->
+  <div id="settings-modal" class="fixed inset-0 z-40 bg-black/75 backdrop-blur-sm hidden items-center justify-center p-4">
+    <div class="w-full max-w-lg rounded-3xl bg-slate-900 border border-sahara-500/30 p-6 space-y-4">
+      <div class="flex items-center justify-between">
+        <h2 class="font-bold text-lg text-white">Connexion Google Sheets &amp; Supabase</h2>
+        <button onclick="closeSettings()" class="text-slate-400 hover:text-white">✕</button>
+      </div>
+      <p class="text-xs text-slate-400 leading-relaxed">
+        Collez l’URL Web App de votre script Google Sheets (<code>backend/google-apps-script.gs</code>) et/ou vos clés Supabase (<code>backend/supabase_schema.sql</code>). Chaque nouvelle demande sur le site sera automatiquement enregistrée.
+      </p>
+      <div class="space-y-3">
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1">Google Apps Script Web App URL</label>
+          <input id="cfg-gs" type="url" placeholder="https://script.google.com/macros/s/.../exec" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1">Supabase Project URL (optionnel)</label>
+          <input id="cfg-sb-url" type="url" placeholder="https://xxxxx.supabase.co" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1">Supabase Anon Public Key (optionnel)</label>
+          <input id="cfg-sb-key" type="text" placeholder="eyJhbGciOi..." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1">Code PIN Admin</label>
+          <input id="cfg-pin" type="text" placeholder="0635" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white" />
+        </div>
+        <button onclick="saveSettings()" class="w-full py-3 rounded-xl bg-sahara-500 text-oasis-950 font-extrabold text-sm hover:bg-sahara-400 transition">Sauvegarder la Configuration</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/wahat-backend.js"></script>
+  <script>
+    let allLeads = [];
+
+    document.getElementById('pin-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const cfg = WahatBackend.getConfig();
+      const val = document.getElementById('pin-input').value.trim();
+      if (val === (cfg.adminPin || '0635')) {
+        document.getElementById('pin-overlay').classList.add('hidden');
+        loadLeads();
+      } else {
+        document.getElementById('pin-err').classList.remove('hidden');
+      }
+    });
+
+    async function loadLeads() {
+      const res = await WahatBackend.fetchAllLeads();
+      allLeads = res.leads || [];
+      const badge = document.getElementById('sync-badge');
+      badge.textContent = res.source === 'supabase'
+        ? 'Connecté : Supabase + Google Sheets'
+        : res.source === 'google_sheets'
+          ? 'Connecté : Google Sheets Live'
+          : 'Mode Local (connectez Google Sheets / Supabase via ⚙)';
+      renderLeads();
+    }
+
+    function renderLeads() {
+      const q = document.getElementById('search-input').value.toLowerCase();
+      const st = document.getElementById('status-filter').value;
+      const filtered = allLeads.filter(l => {
+        const matchQ = !q || [l.name, l.city, l.phone, l.service].some(v => (v || '').toLowerCase().includes(q));
+        const matchS = st === 'all' || l.status === st;
+        return matchQ && matchS;
+      });
+
+      document.getElementById('kpi-total').textContent = allLeads.length;
+      document.getElementById('kpi-new').textContent = allLeads.filter(l => l.status === 'Nouveau').length;
+      document.getElementById('kpi-won').textContent = allLeads.filter(l => l.status === 'Confirmé' || l.status === 'Planté').length;
+      const totalMad = allLeads.reduce((s, l) => s + Number(l.estimate_mad || 0), 0);
+      document.getElementById('kpi-rev').textContent = totalMad.toLocaleString('fr-FR') + ' DH';
+
+      const tbody = document.getElementById('leads-tbody');
+      if (!filtered.length) {
+        tbody.innerHTML = '<tr><td colspan="6" class="px-4 py-10 text-center text-slate-500">Aucune demande pour le moment.</td></tr>';
+        return;
+      }
+
+      tbody.innerHTML = filtered.map(l => {
+        const dt = l.created_at ? new Date(l.created_at).toLocaleDateString('fr-FR', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' }) : '';
+        const cleanPhone = (l.phone || '').replace(/\D/g, '');
+        const waHref = cleanPhone ? `https://wa.me/${cleanPhone.startsWith('0') ? '212' + cleanPhone.slice(1) : cleanPhone}?text=${encodeURIComponent('Bonjour ' + (l.name || '') + ', c’est Omar de la Pépinière Oasis Zagora (Had Soualem) suite à votre demande pour : ' + (l.service || ''))}` : '#';
+        return `
+          <tr class="hover:bg-slate-800/40 transition">
+            <td class="px-4 py-3.5">
+              <div class="font-bold text-white">${escapeHtml(l.name || 'Sans nom')}</div>
+              <div class="text-xs text-slate-400">${escapeHtml(l.phone || 'Via WhatsApp')} • ${dt}</div>
+            </td>
+            <td class="px-4 py-3.5 text-slate-200">${escapeHtml(l.city || '-')}</td>
+            <td class="px-4 py-3.5">
+              <div class="text-slate-200 font-medium">${escapeHtml(l.service || '-')}</div>
+              <div class="text-xs text-slate-400">${escapeHtml(l.size || '')}</div>
+            </td>
+            <td class="px-4 py-3.5">
+              <input type="number" value="${Number(l.estimate_mad || 0)}" onchange="updateField('${l.id}', 'estimate_mad', Number(this.value))" class="w-24 px-2 py-1 rounded-lg bg-slate-950 border border-slate-700 text-xs text-sahara-400 font-bold" />
+            </td>
+            <td class="px-4 py-3.5">
+              <select onchange="updateField('${l.id}', 'status', this.value)" class="px-2.5 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs font-bold text-white">
+                ${['Nouveau','Contacté','Devis envoyé','Confirmé','Planté'].map(s => `<option value="${s}" ${l.status === s ? 'selected' : ''}>${s}</option>`).join('')}
+              </select>
+            </td>
+            <td class="px-4 py-3.5 text-right">
+              ${cleanPhone ? `<a href="${waHref}" target="_blank" class="inline-flex items-center px-3 py-1.5 rounded-lg bg-emerald-600/20 text-emerald-400 border border-emerald-500/30 text-xs font-bold hover:bg-emerald-600 hover:text-white transition">WhatsApp</a>` : '<span class="text-xs text-slate-500">WhatsApp direct</span>'}
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    async function updateField(id, field, value) {
+      await WahatBackend.updateLead(id, { [field]: value });
+      allLeads = WahatBackend.getLocalLeads();
+      renderLeads();
+    }
+
+    function escapeHtml(s) {
+      return String(s).replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+    }
+
+    document.getElementById('search-input').addEventListener('input', renderLeads);
+    document.getElementById('status-filter').addEventListener('change', renderLeads);
+
+    function openAddLead() { document.getElementById('add-modal').classList.replace('hidden', 'flex'); }
+    function closeAddLead() { document.getElementById('add-modal').classList.replace('flex', 'hidden'); }
+
+    document.getElementById('add-lead-form').addEventListener('submit', async function(e) {
+      e.preventDefault();
+      await WahatBackend.submitLead({
+        name: document.getElementById('m-name').value,
+        phone: document.getElementById('m-phone').value,
+        city: document.getElementById('m-city').value,
+        service: document.getElementById('m-service').value,
+        size: document.getElementById('m-size').value,
+        lang: 'fr'
+      });
+      this.reset();
+      closeAddLead();
+      loadLeads();
+    });
+
+    function openSettings() {
+      const cfg = WahatBackend.getConfig();
+      document.getElementById('cfg-gs').value = cfg.googleSheetUrl || '';
+      document.getElementById('cfg-sb-url').value = cfg.supabaseUrl || '';
+      document.getElementById('cfg-sb-key').value = cfg.supabaseKey || '';
+      document.getElementById('cfg-pin').value = cfg.adminPin || '0635';
+      document.getElementById('settings-modal').classList.replace('hidden', 'flex');
+    }
+    function closeSettings() { document.getElementById('settings-modal').classList.replace('flex', 'hidden'); }
+    function saveSettings() {
+      WahatBackend.saveConfig({
+        googleSheetUrl: document.getElementById('cfg-gs').value.trim(),
+        supabaseUrl: document.getElementById('cfg-sb-url').value.trim(),
+        supabaseKey: document.getElementById('cfg-sb-key').value.trim(),
+        adminPin: document.getElementById('cfg-pin').value.trim() || '0635'
+      });
+      closeSettings();
+      loadLeads();
+    }
+
+    function exportCSV() {
+      const headers = ['ID', 'Date', 'Nom', 'Telephone', 'Ville', 'Service', 'Surface', 'Statut', 'Devis_MAD'];
+      const rows = allLeads.map(l => [l.id, l.created_at, l.name, l.phone, l.city, l.service, l.size, l.status, l.estimate_mad].map(v => `"${String(v || '').replace(/"/g, '""')}"`).join(','));
+      const csv = '\uFEFF' + [headers.join(','), ...rows].join('\n');
+      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `oasis-zagora-leads-${new Date().toISOString().slice(0,10)}.csv`;
+      a.click();
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pépinière Oasis Zagora | Had Soualem — Palmiers, Oliviers, Figuier de Barbarie & Aménagement (06 35 67 67 16)</title>
+  <meta name="description" content="Pépinière Oasis Zagora par Omar (Ait Baamrane - Had Soualem). Aménagement de fermes et villas de luxe, culture du figuier de Barbarie résistant, palmiers Washingtonia & Medjool, oliviers centenaires et cyprès. Tél/WhatsApp : 06 35 67 67 16." />
+  <link rel="icon" type="image/png" href="assets/images/logo/favicon.png" />
+
+  <!-- Behance Luxury Fonts: Cinzel + Cormorant Garamond + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            oasis: {
+              950: '#04140D',
+              900: '#0A2E20',
+              800: '#124632',
+              700: '#1B6045',
+              100: '#E7F3ED',
+              50:  '#F4FAF7',
+            },
+            sahara: {
+              400: '#E7C882',
+              500: '#C89B54',
+              600: '#9F7430',
+              100: '#FBF5EA',
+            },
+            cream: '#FAF8F4',
+          },
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            serif: ['Cormorant Garamond', 'serif'],
+            display: ['Cinzel', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #FAF8F4; color: #0F231A; }
+    .font-editorial { font-family: 'Cormorant Garamond', serif; }
+    .font-royal { font-family: 'Cinzel', serif; }
+
+    /* Behance-grade 3D Metallic Gold & Silver Foil Text Effects */
+    .gold-foil-text {
+      background: linear-gradient(135deg, #FFF3C4 0%, #E5B95C 28%, #B8862D 52%, #F6DC93 76%, #9E6E1E 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 2px 10px rgba(200, 155, 84, 0.25));
+    }
+    .silver-foil-text {
+      background: linear-gradient(135deg, #FFFFFF 0%, #D1D8D4 35%, #8E9B94 60%, #F3F6F4 85%, #9AA6A0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 2px 8px rgba(255, 255, 255, 0.15));
+    }
+
+    .glass-nav {
+      background: rgba(250, 248, 244, 0.88);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
+    .gold-border-glow {
+      box-shadow: 0 0 0 1px rgba(200, 155, 84, 0.35), 0 24px 60px -15px rgba(4, 20, 13, 0.55);
+    }
+    .shimmer-btn { position: relative; overflow: hidden; }
+    .shimmer-btn::after {
+      content: '';
+      position: absolute;
+      top: 0; left: -120%;
+      width: 60%; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.32), transparent);
+      transform: skewX(-20deg);
+      animation: shimmer 3.2s infinite;
+    }
+    @keyframes shimmer {
+      0% { left: -120%; }
+      45%, 100% { left: 160%; }
+    }
+    .card-hover { transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease; }
+    .card-hover:hover { transform: translateY(-6px); box-shadow: 0 24px 48px -12px rgba(10, 46, 32, 0.16); }
+    .filter-btn.active { background-color: #0A2E20; color: #FFFFFF; border-color: #0A2E20; }
+  </style>
+</head>
+<body class="pb-20 md:pb-0 antialiased selection:bg-oasis-900 selection:text-white">
+
+  <!-- TOP BAR -->
+  <div class="bg-oasis-950 text-white text-xs sm:text-sm py-2 px-4 text-center border-b border-sahara-500/20">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+      <span class="inline-flex items-center gap-1.5 text-sahara-400 font-bold">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        Ouvert 7j/7 — Had Soualem (Route d’Azemmour)
+      </span>
+      <span class="text-white/40 hidden sm:inline">|</span>
+      <span class="text-white/85">Livraison & Plantation : Had Soualem • Dar Bouazza • Bouskoura • Tamaris • Casablanca</span>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-50 glass-nav border-b border-oasis-900/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-3">
+        <img src="assets/images/logo/logo_opt.png" alt="Logo Pépinière Oasis Zagora" class="w-12 h-12 rounded-xl object-contain bg-white p-1 shadow-sm border border-oasis-900/10" />
+        <div>
+          <div class="font-royal font-extrabold text-base sm:text-lg text-oasis-900 tracking-wide">OASIS ZAGORA</div>
+          <div class="text-xs text-sahara-600 font-bold">Omar • Ait Baamrane — Had Soualem</div>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-bold text-oasis-900/80">
+        <a href="#services" class="hover:text-oasis-900 transition">Aménagement</a>
+        <a href="#catalog" class="hover:text-oasis-900 transition">Catalogue</a>
+        <a href="#real-nursery" class="hover:text-oasis-900 transition">Photos Réelles</a>
+        <a href="#projects" class="hover:text-oasis-900 transition">Réalisations</a>
+        <a href="#quote" class="hover:text-oasis-900 transition">Devis Express</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <a href="index.html" class="px-3 py-2 rounded-xl border border-oasis-900/15 text-xs font-extrabold text-oasis-900 hover:bg-oasis-900 hover:text-white transition">
+          العربية
+        </a>
+        <a href="tel:+212635676716" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-sahara-100 text-oasis-900 text-sm font-extrabold border border-sahara-500/30 hover:bg-sahara-500 hover:text-white transition">
+          06 35 67 67 16
+        </a>
+        <a href="https://wa.me/212635676716?text=Bonjour%20Omar,%20je%20souhaite%20un%20renseignement%20pour%20la%20p%C3%A9pini%C3%A8re%20Oasis%20Zagora." target="_blank" rel="noopener" class="shimmer-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-oasis-900 text-white text-sm font-bold shadow-lg shadow-oasis-900/20 hover:bg-oasis-800 transition">
+          WhatsApp Direct
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- CINEMATIC BEHANCE-GRADE HERO -->
+  <section class="relative overflow-hidden bg-oasis-950 text-white pt-12 pb-20 lg:pt-16 lg:pb-24">
+    <div class="absolute inset-0 opacity-35">
+      <img src="assets/images/design/hero_luxury_oasis.jpg" alt="Jardin de villa marocaine de luxe" class="w-full h-full object-cover" />
+    </div>
+    <div class="absolute inset-0 bg-gradient-to-r from-oasis-950 via-oasis-950/90 to-oasis-950/55"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 border border-sahara-500/40 backdrop-blur-md text-xs sm:text-sm font-bold text-sahara-400">
+            <span>✦</span>
+            <span>Savoir-faire Ait Baamrane &amp; Oasis de Zagora à Had Soualem</span>
+          </div>
+
+          <h1 class="font-editorial font-bold text-4xl sm:text-5xl lg:text-6xl leading-[1.12]">
+            L’Art du <span class="gold-foil-text font-royal">Paysage d’Exception</span> pour Vos Domaines &amp; Villas
+          </h1>
+
+          <p class="text-base sm:text-lg text-white/80 leading-relaxed max-w-2xl">
+            Dirigée par <strong class="text-white">Omar</strong> à Had Soualem : pépinière de gros &amp; détail spécialisée dans la <strong class="text-sahara-400">culture du Figuier de Barbarie résistant</strong>, palmiers Washingtonia &amp; Medjool, oliviers centenaires sculptés, cyprès de haie et aménagement clé en main.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="#quote" class="shimmer-btn inline-flex items-center gap-2 px-7 py-4 rounded-2xl bg-gradient-to-r from-sahara-500 to-sahara-400 text-oasis-950 font-extrabold text-base shadow-xl shadow-sahara-500/25 hover:brightness-110 transition">
+              <span>Demander un Devis Express</span>
+              <span>→</span>
+            </a>
+            <a href="tel:+212635676716" class="inline-flex items-center gap-2 px-6 py-4 rounded-2xl bg-white/10 border border-white/25 text-white font-bold text-base backdrop-blur-md hover:bg-white/20 transition">
+              <span>📞 06 35 67 67 16</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-3 gap-5 pt-6 border-t border-white/15 max-w-xl">
+            <div>
+              <div class="font-royal font-extrabold text-2xl sm:text-3xl gold-foil-text">+15 Ans</div>
+              <div class="text-xs sm:text-sm text-white/65">Savoir-faire Saharien</div>
+            </div>
+            <div>
+              <div class="font-royal font-extrabold text-2xl sm:text-3xl silver-foil-text">+250</div>
+              <div class="text-xs sm:text-sm text-white/65">Villas &amp; Fermes</div>
+            </div>
+            <div>
+              <div class="font-royal font-extrabold text-2xl sm:text-3xl gold-foil-text">100%</div>
+              <div class="text-xs sm:text-sm text-white/65">Reprise Garantie</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Gold/Silver Crest + Real Nursery Entrance Card -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-3xl overflow-hidden gold-border-glow bg-oasis-900/70 backdrop-blur-xl p-3">
+            <div class="relative rounded-2xl overflow-hidden aspect-[4/3]">
+              <img src="assets/images/real/nursery_entrance.jpg" alt="Entrée réelle de la pépinière Oasis Zagora Had Soualem" class="w-full h-full object-cover" />
+              <div class="absolute inset-0 bg-gradient-to-t from-oasis-950/85 via-transparent to-transparent"></div>
+              <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between gap-3">
+                <div>
+                  <span class="inline-block px-2.5 py-0.5 rounded-md bg-sahara-500 text-oasis-950 text-[11px] font-extrabold mb-1">PHOTO RÉELLE • HAD SOUALEM</span>
+                  <div class="font-bold text-white text-sm">Pépinière Oasis Zagora — 06 35 67 67 16</div>
+                </div>
+                <img src="assets/images/design/gold_silver_crest.jpg" alt="Emblème Or & Argent" class="w-14 h-14 rounded-xl object-cover border border-sahara-400/50 shadow-lg shrink-0" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENTO SERVICES -->
+  <section id="services" class="py-16 bg-white border-b border-oasis-900/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-12">
+        <span class="text-sahara-600 font-bold text-xs uppercase tracking-[0.2em]">Expertise Botanique &amp; Paysagère</span>
+        <h2 class="font-editorial font-bold text-3xl sm:text-5xl text-oasis-950 mt-2">
+          De la Pépinière à Votre Domaine Clé en Main
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-12 gap-5">
+        <div class="md:col-span-7 rounded-3xl bg-oasis-900 text-white p-7 sm:p-9 relative overflow-hidden card-hover">
+          <div class="relative z-10 max-w-lg">
+            <span class="inline-block px-3 py-1 rounded-full bg-sahara-500/20 text-sahara-400 text-xs font-bold mb-4">Bouskoura • Dar Bouazza • Had Soualem</span>
+            <h3 class="font-editorial font-bold text-3xl mb-3">Création de Fermes Vertes &amp; Jardins de Villas</h3>
+            <p class="text-white/80 text-sm sm:text-base leading-relaxed mb-6">
+              Terrassement, apport de terreau fertile, plantation de grands palmiers et oliviers centenaires, gazon en plaques et arrosage automatique goutte-à-goutte.
+            </p>
+            <a href="https://wa.me/212635676716?text=Bonjour%20Omar,%20je%20souhaite%20un%20devis%20pour%20l%E2%80%99am%C3%A9nagement%20de%20ma%20villa%20/%20ferme." target="_blank" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-sahara-500 text-oasis-950 font-extrabold text-sm hover:bg-white transition">
+              Demander une visite terrain →
+            </a>
+          </div>
+        </div>
+
+        <div class="md:col-span-5 rounded-3xl overflow-hidden relative bg-oasis-950 text-white p-7 sm:p-9 card-hover">
+          <img src="assets/images/design/figuier_luxury_visual.jpg" alt="Figuier de Barbarie résistant Ait Baamrane" class="absolute inset-0 w-full h-full object-cover opacity-40" />
+          <div class="relative z-10">
+            <span class="inline-block px-3 py-1 rounded-full bg-sahara-500 text-oasis-950 text-xs font-extrabold mb-3">Spécialité Ait Baamrane</span>
+            <h3 class="font-editorial font-bold text-2xl sm:text-3xl mb-2">Figuier de Barbarie (Hindiya)</h3>
+            <p class="text-white/85 text-sm sm:text-base leading-relaxed mb-4">
+              Fourniture et plantation de raquettes et plants de Figuier de Barbarie sélectionnés pour leur vigueur et résistance — idéal pour exploitations agricoles et haies défensives.
+            </p>
+          </div>
+        </div>
+
+        <div class="md:col-span-4 rounded-3xl bg-cream border border-oasis-900/10 p-6 card-hover">
+          <div class="text-2xl mb-2">🌴</div>
+          <h3 class="font-bold text-lg text-oasis-950 mb-1.5">Palmiers &amp; Oliviers Centenaires</h3>
+          <p class="text-sm text-oasis-900/70">Washingtonia Robusta, Dattier Medjool de Zagora et oliviers sculptés prêts à planter.</p>
+        </div>
+
+        <div class="md:col-span-4 rounded-3xl bg-cream border border-oasis-900/10 p-6 card-hover">
+          <div class="text-2xl mb-2">🌲</div>
+          <h3 class="font-bold text-lg text-oasis-950 mb-1.5">Haies de Cyprès &amp; Fruitiers</h3>
+          <p class="text-sm text-oasis-900/70">Stock permanent de cyprès brise-vent en gros et arbres fruitiers en grands conteneurs.</p>
+        </div>
+
+        <div class="md:col-span-4 rounded-3xl bg-cream border border-oasis-900/10 p-6 card-hover">
+          <div class="text-2xl mb-2">🪴</div>
+          <h3 class="font-bold text-lg text-oasis-950 mb-1.5">Terreau &amp; Décoration Extérieure</h3>
+          <p class="text-sm text-oasis-900/70">Sacs de terreau enrichi, agaves, bougainvilliers et aménagements minéraux sahariens.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATALOG -->
+  <section id="catalog" class="py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="text-sahara-600 font-bold text-xs uppercase tracking-[0.2em]">Stock Réel à Had Soualem</span>
+          <h2 class="font-editorial font-bold text-3xl sm:text-5xl text-oasis-950 mt-1">Catalogue de la Pépinière</h2>
+        </div>
+        <div class="flex flex-wrap gap-2" id="catalog-filters">
+          <button data-filter="all" class="filter-btn active px-4 py-2 rounded-xl border border-oasis-900/15 text-sm font-bold transition">Tout</button>
+          <button data-filter="olives" class="filter-btn px-4 py-2 rounded-xl border border-oasis-900/15 text-sm font-bold bg-white transition">Oliviers &amp; Fruitiers</button>
+          <button data-filter="palms" class="filter-btn px-4 py-2 rounded-xl border border-oasis-900/15 text-sm font-bold bg-white transition">Palmiers</button>
+          <button data-filter="hedges" class="filter-btn px-4 py-2 rounded-xl border border-oasis-900/15 text-sm font-bold bg-white transition">Haies &amp; Cactus</button>
+          <button data-filter="decor" class="filter-btn px-4 py-2 rounded-xl border border-oasis-900/15 text-sm font-bold bg-white transition">Terreau &amp; Décor</button>
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="catalog-grid">
+        <article data-cat="olives" class="catalog-item rounded-3xl bg-white border border-oasis-900/10 overflow-hidden card-hover flex flex-col">
+          <div class="relative h-64"><img src="assets/images/real/olive_bonsai_rosemary.jpg" alt="Olivier centenaire et romarin" class="w-full h-full object-cover" /><span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-oasis-900 text-white text-xs font-bold">Photo Réelle</span></div>
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-bold text-xl text-oasis-950 mb-1.5">Oliviers Centenaires &amp; Romarin</h3>
+            <p class="text-sm text-oasis-900/70 mb-4 flex-1">Sujets sculptés en bacs prêts pour entrée de villa ou piscine, accompagnés de plants de romarin.</p>
+            <a href="https://wa.me/212635676716?text=Bonjour%20Omar,%20quel%20est%20le%20tarif%20pour%20vos%20Oliviers%20Centenaires%20?" target="_blank" class="w-full text-center py-3 rounded-xl bg-oasis-50 text-oasis-900 font-bold text-sm border border-oasis-900/15 hover:bg-oasis-900 hover:text-white transition">Demander le tarif WhatsApp</a>
+          </div>
+        </article>
+
+        <article data-cat="hedges" class="catalog-item rounded-3xl bg-white border border-oasis-900/10 overflow-hidden card-hover flex flex-col">
+          <div class="relative h-64"><img src="assets/images/real/cypress_hedges_rows.jpg" alt="Haies de cyprès en gros" class="w-full h-full object-cover" /><span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-oasis-900 text-white text-xs font-bold">Photo Réelle • Gros</span></div>
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-bold text-xl text-oasis-950 mb-1.5">Cyprès &amp; Haies Brise-Vent</h3>
+            <p class="text-sm text-oasis-900/70 mb-4 flex-1">Des milliers de plants vigoureux pour clôturer villas, fermes et domaines agricoles.</p>
+            <a href="https://wa.me/212635676716?text=Bonjour%20Omar,%20je%20veux%20un%20devis%20pour%20des%20plants%20de%20Cypr%C3%A8s." target="_blank" class="w-full text-center py-3 rounded-xl bg-oasis-50 text-oasis-900 font-bold text-sm border border-oasis-900/15 hover:bg-oasis-900 hover:text-white transition">Demander le tarif WhatsApp</a>
+          </div>
+        </article>
+
+        <article data-cat="olives" class="catalog-item rounded-3xl bg-white border border-oasis-900/10 overflow-hidden card-hover flex flex-col">
+          <div class="relative h-64"><img src="assets/images/real/large_potted_trees.jpg" alt="Grands arbres fruitiers en conteneurs" class="w-full h-full object-cover" /><span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-oasis-900 text-white text-xs font-bold">Photo Réelle</span></div>
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-bold text-xl text-oasis-950 mb-1.5">Arbres Fruitiers &amp; d’Ombrage XL</h3>
+            <p class="text-sm text-oasis-900/70 mb-4 flex-1">Sujets formés en grands conteneurs pour une reprise immédiate dans votre jardin ou verger.</p>
+            <a href="https://wa.me/212635676716?text=Bonjour%20Omar,%20je%20cherche%20des%20arbres%20fruitiers%20en%20grands%20pots." target="_blank" class="w-full text-center py-3 rounded-xl bg-oasis-50 text-oasis-900 font-bold text-sm border border-oasis-900/15 hover:bg-oasis-900 hover:text-white transition">Demander le tarif WhatsApp</a>
+          </div>
+        </article>
+
+        <article data-cat="hedges" class="catalog-item rounded-3xl bg-white border border-oasis-900/10 overflow-hidden card-hover flex flex-col">
+          <div class="relative h-64"><img src="assets/images/real/agave_palms_stock.jpg" alt="Figuier de Barbarie et agaves" class="w-full h-full object-cover" /><span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-sahara-500 text-oasis-950 text-xs font-extrabold">Spécialité Ait Baamrane</span></div>
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-bold text-xl text-oasis-950 mb-1.5">Figuier de Barbarie &amp; Agaves</h3>
+            <p class="text-sm text-oasis-900/70 mb-4 flex-1">Variétés résistantes du Sud marocain pour vergers productifs ou jardins secs architecturaux.</p>
+            <a href="https://wa.me/212635676716?text=Bonjour%20Omar,%20je%20suis%20int%C3%A9ress%C3%A9%20par%20le%20Figuier%20de%20Barbarie." target="_blank" class="w-full text-center py-3 rounded-xl bg-oasis-50 text-oasis-900 font-bold text-sm border border-oasis-900/15 hover:bg-oasis-900 hover:text-white transition">Demander le tarif WhatsApp</a>
+          </div>
+        </article>
+
+        <article data-cat="palms" class="catalog-item rounded-3xl bg-white border border-oasis-900/10 overflow-hidden card-hover flex flex-col">
+          <div class="relative h-64"><img src="assets/images/plants/washingtonia_palm.jpg" alt="Palmiers Washingtonia et Medjool" class="w-full h-full object-cover" /><span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-oasis-900 text-white text-xs font-bold">Toutes Tailles</span></div>
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-bold text-xl text-oasis-950 mb-1.5">Palmiers Washingtonia &amp; Medjool</h3>
+            <p class="text-sm text-oasis-900/70 mb-4 flex-1">Palmiers de 1,5 m à 6 m avec transport par grue et mise en terre par notre équipe.</p>
+            <a href="https://wa.me/212635676716?text=Bonjour%20Omar,%20quel%20est%20le%20prix%20pour%20des%20palmiers%20?" target="_blank" class="w-full text-center py-3 rounded-xl bg-oasis-50 text-oasis-900 font-bold text-sm border border-oasis-900/15 hover:bg-oasis-900 hover:text-white transition">Demander le tarif WhatsApp</a>
+          </div>
+        </article>
+
+        <article data-cat="decor" class="catalog-item rounded-3xl bg-white border border-oasis-900/10 overflow-hidden card-hover flex flex-col">
+          <div class="relative h-64"><img src="assets/images/real/olive_terreau_stock.jpg" alt="Stock de terreau agricole" class="w-full h-full object-cover" /><span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-oasis-900 text-white text-xs font-bold">Stock Permanent</span></div>
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-bold text-xl text-oasis-950 mb-1.5">Terreau Fertile &amp; Plantes Ornementales</h3>
+            <p class="text-sm text-oasis-900/70 mb-4 flex-1">Sacs de terreau professionnel en palette, bougainvilliers grimpants et cycas pour bordures.</p>
+            <a href="https://wa.me/212635676716?text=Bonjour%20Omar,%20je%20souhaite%20commander%20du%20terreau%20/%20plantes." target="_blank" class="w-full text-center py-3 rounded-xl bg-oasis-50 text-oasis-900 font-bold text-sm border border-oasis-900/15 hover:bg-oasis-900 hover:text-white transition">Demander le tarif WhatsApp</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- REAL NURSERY PHOTOS -->
+  <section id="real-nursery" class="py-16 bg-oasis-950 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="text-sahara-400 font-bold text-xs uppercase tracking-[0.2em]">Visite Virtuelle</span>
+          <h2 class="font-editorial font-bold text-3xl sm:text-5xl mt-1">Photos Réelles de Notre Pépinière — Had Soualem</h2>
+        </div>
+        <a href="tel:+212635676716" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-sahara-500 text-oasis-950 font-extrabold text-sm hover:bg-white transition">
+          Appeler Omar : 06 35 67 67 16
+        </a>
+      </div>
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="rounded-2xl overflow-hidden aspect-[4/5] border border-white/10"><img src="assets/images/real/nursery_entrance.jpg" alt="Entrée Oasis Zagora" class="w-full h-full object-cover hover:scale-105 transition duration-500" /></div>
+        <div class="rounded-2xl overflow-hidden aspect-[4/5] border border-white/10"><img src="assets/images/real/olive_bonsai_rosemary.jpg" alt="Oliviers et romarin" class="w-full h-full object-cover hover:scale-105 transition duration-500" /></div>
+        <div class="rounded-2xl overflow-hidden aspect-[4/5] border border-white/10"><img src="assets/images/real/fruit_trees_containers.jpg" alt="Arbres fruitiers" class="w-full h-full object-cover hover:scale-105 transition duration-500" /></div>
+        <div class="rounded-2xl overflow-hidden aspect-[4/5] border border-white/10"><img src="assets/images/real/saplings_cypress_stock.jpg" alt="Stock de cyprès" class="w-full h-full object-cover hover:scale-105 transition duration-500" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="py-16 bg-white border-b border-oasis-900/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-sahara-600 font-bold text-xs uppercase tracking-[0.2em]">Portfolio</span>
+        <h2 class="font-editorial font-bold text-3xl sm:text-5xl text-oasis-950 mt-1">Villas &amp; Domaines Aménagés</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="rounded-3xl overflow-hidden border border-oasis-900/10 bg-cream card-hover">
+          <img src="assets/images/gallery/villa_bouskoura.jpg" alt="Villa Bouskoura" class="w-full h-56 object-cover" />
+          <div class="p-6"><span class="text-xs font-bold text-sahara-600">BOUSKOURA</span><h3 class="font-bold text-xl text-oasis-950 mt-1">Jardin contemporain &amp; palmiers Washingtonia</h3></div>
+        </div>
+        <div class="rounded-3xl overflow-hidden border border-oasis-900/10 bg-cream card-hover">
+          <img src="assets/images/gallery/villa_dar_bouazza.jpg" alt="Villa Dar Bouazza" class="w-full h-56 object-cover" />
+          <div class="p-6"><span class="text-xs font-bold text-sahara-600">DAR BOUAZZA &amp; TAMARIS</span><h3 class="font-bold text-xl text-oasis-950 mt-1">Contour piscine, gazon &amp; olivier sculpté</h3></div>
+        </div>
+        <div class="rounded-3xl overflow-hidden border border-oasis-900/10 bg-cream card-hover">
+          <img src="assets/images/gallery/villa_had_soualem.jpg" alt="Ferme Had Soualem" class="w-full h-56 object-cover" />
+          <div class="p-6"><span class="text-xs font-bold text-sahara-600">HAD SOUALEM</span><h3 class="font-bold text-xl text-oasis-950 mt-1">Ferme verte complète avec goutte-à-goutte</h3></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE BUILDER -->
+  <section id="quote" class="py-16">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-[32px] bg-oasis-900 text-white p-7 sm:p-12 shadow-2xl border border-sahara-500/35">
+        <div class="text-center max-w-xl mx-auto mb-8">
+          <span class="inline-block px-3 py-1 rounded-full bg-sahara-500 text-oasis-950 text-xs font-extrabold mb-3">Réponse Rapide WhatsApp</span>
+          <h2 class="font-editorial font-bold text-3xl sm:text-4xl">Recevez Votre Devis en 30 Secondes</h2>
+          <p class="text-white/75 text-sm sm:text-base mt-2">Sélectionnez votre besoin et envoyez directement à Omar au <span class="font-bold text-sahara-400">06 35 67 67 16</span></p>
+        </div>
+
+        <form id="quote-form" class="grid sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-bold text-white/80 mb-1.5">Nom Complet</label>
+            <input type="text" id="q-name" required placeholder="Ex: Karim Alami" class="w-full px-4 py-3.5 rounded-xl bg-white/10 border border-white/20 text-white placeholder-white/40 focus:outline-none focus:border-sahara-500" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-white/80 mb-1.5">Téléphone / WhatsApp</label>
+            <input type="tel" id="q-phone" required placeholder="Ex: 06 XX XX XX XX" class="w-full px-4 py-3.5 rounded-xl bg-white/10 border border-white/20 text-white placeholder-white/40 focus:outline-none focus:border-sahara-500" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-white/80 mb-1.5">Ville / Zone</label>
+            <select id="q-city" class="w-full px-4 py-3.5 rounded-xl bg-oasis-950 border border-white/20 text-white focus:outline-none focus:border-sahara-500">
+              <option value="Had Soualem">Had Soualem</option>
+              <option value="Bouskoura">Bouskoura</option>
+              <option value="Dar Bouazza / Tamaris">Dar Bouazza / Tamaris</option>
+              <option value="Casablanca">Casablanca</option>
+              <option value="Berrechid / Settat">Berrechid / Settat</option>
+              <option value="El Jadida / Azemmour">El Jadida / Azemmour</option>
+              <option value="Autre ville">Autre ville</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-white/80 mb-1.5">Prestation souhaitée</label>
+            <select id="q-service" class="w-full px-4 py-3.5 rounded-xl bg-oasis-950 border border-white/20 text-white focus:outline-none focus:border-sahara-500">
+              <option value="Aménagement de ferme ou jardin de villa">Aménagement de ferme ou jardin de villa</option>
+              <option value="Plants de Figuier de Barbarie (Hindiya)">Plants de Figuier de Barbarie (Hindiya)</option>
+              <option value="Palmiers Washingtonia / Medjool">Palmiers Washingtonia / Medjool</option>
+              <option value="Oliviers Centenaires">Oliviers Centenaires</option>
+              <option value="Cyprès de haie en gros">Cyprès de haie en gros</option>
+              <option value="Arbres fruitiers & Terreau">Arbres fruitiers &amp; Terreau</option>
+            </select>
+          </div>
+          <div class="sm:col-span-2">
+            <label class="block text-xs font-bold text-white/80 mb-1.5">Surface ou Quantité estimée</label>
+            <input type="text" id="q-size" placeholder="Ex: 500 m² ou 40 arbres" class="w-full px-4 py-3.5 rounded-xl bg-white/10 border border-white/20 text-white placeholder-white/40 focus:outline-none focus:border-sahara-500" />
+          </div>
+          <div class="sm:col-span-2 pt-2">
+            <button type="submit" class="shimmer-btn w-full py-4 rounded-2xl bg-sahara-500 text-oasis-950 font-extrabold text-lg hover:bg-white transition shadow-xl">
+              Envoyer sur le WhatsApp d’Omar (06 35 67 67 16)
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-oasis-950 text-white/80 py-10 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+        <img src="assets/images/logo/logo_opt.png" alt="Oasis Zagora" class="w-11 h-11 rounded-xl bg-white p-1" />
+        <div>
+          <div class="font-royal font-bold text-white">PÉPINIÈRE OASIS ZAGORA</div>
+          <div class="text-xs text-white/60">Ait Baamrane Sahara Marocain • Had Soualem</div>
+        </div>
+      </div>
+      <div class="text-sm">
+        Tél &amp; WhatsApp : <a href="tel:+212635676716" class="font-extrabold text-sahara-400 hover:underline">06 35 67 67 16</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- STICKY MOBILE BAR -->
+  <div class="fixed bottom-0 inset-x-0 z-50 md:hidden bg-white/95 backdrop-blur-md border-t border-oasis-900/15 p-3 grid grid-cols-2 gap-2.5 shadow-2xl">
+    <a href="tel:+212635676716" class="flex items-center justify-center gap-2 py-3 rounded-xl bg-sahara-100 text-oasis-950 font-extrabold text-sm border border-sahara-500/40">📞 06 35 67 67 16</a>
+    <a href="https://wa.me/212635676716?text=Bonjour%20Omar,%20je%20souhaite%20un%20devis." target="_blank" class="flex items-center justify-center gap-2 py-3 rounded-xl bg-oasis-900 text-white font-bold text-sm">💬 WhatsApp</a>
+  </div>
+
+  <script src="assets/js/wahat-backend.js"></script>
+  <script>
+    const filterBtns = document.querySelectorAll('#catalog-filters .filter-btn');
+    const items = document.querySelectorAll('#catalog-grid .catalog-item');
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        items.forEach(item => {
+          item.classList.toggle('hidden', !(filter === 'all' || item.dataset.cat === filter));
+        });
+      });
+    });
+
+    document.getElementById('quote-form').addEventListener('submit', async function(e) {
+      e.preventDefault();
+      const name = document.getElementById('q-name').value.trim();
+      const phone = document.getElementById('q-phone').value.trim();
+      const city = document.getElementById('q-city').value;
+      const service = document.getElementById('q-service').value;
+      const size = document.getElementById('q-size').value.trim() || 'Non précisé';
+      if (window.WahatBackend) {
+        await WahatBackend.submitLead({ name, phone, city, service, size, lang: 'fr' });
+      }
+      const msg = `Bonjour Omar,\nNom : ${name}\nTél : ${phone}\nVille : ${city}\nService : ${service}\nSurface / Quantité : ${size}\nMerci !`;
+      window.open(`https://wa.me/212635676716?text=${encodeURIComponent(msg)}`, '_blank');
+    });
+  </script>
+</body>
+</html>
