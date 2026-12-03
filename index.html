@@ -1,401 +1,443 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" class="scroll-smooth">
+<html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>منبت واحة زاكورة للغرس | حد السوالم — تشييد الضيعات، التين الشوكي، النخيل والزيتون (0635676716)</title>
-  <meta name="description" content="منبت واحة زاكورة للغرس بإدارة عمر (آيت بعمران الصحراء المغربية - حد السوالم). تشييد وتهيئة الضيعات الخضراء والفيلات، زراعة التين الشوكي الهندية، توريد النخيل، الزيتون المعمر، السرو والأشجار المثمرة. للتواصل: 0635676716" />
+  <meta name="description" content="منبت واحة زاكورة للغرس بإدارة عمر (آيت بعمران الصحراء المغربية - حد السوالم). تشييد وتهيئة الضيعات الخضراء والفيلات، زراعة التين الشوكي الهندية، توريد النخيل والزيتون المعمر. للتواصل: 0635676716" />
   <link rel="icon" type="image/png" href="assets/images/logo/favicon.png" />
 
-  <!-- Fonts: Amiri + Cairo + Tajawal for luxury Arabic RTL -->
+  <!-- Arabic Editorial Typography: Amiri + Cairo + Tajawal -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
 
-  <!-- Tailwind CSS v3 CDN -->
+  <!-- Real ThemeForest Vendor Assets -->
+  <link rel="stylesheet" href="assets/css/font-awesome.min.css" />
+  <link rel="stylesheet" href="assets/css/swiper-bundle.min.css" />
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            oasis: {
-              950: '#051A11',
-              900: '#0A2E20',
-              800: '#124632',
-              700: '#1B6045',
-              100: '#E7F3ED',
-              50:  '#F4FAF7',
-            },
-            sahara: {
-              500: '#C89B54',
-              600: '#A97E39',
-              100: '#FBF5EA',
-            },
-            cream: '#FAF8F4',
+            oasis: { 950: '#04140D', 900: '#0A2E20', 800: '#124632', 700: '#1B6045', 100: '#E7F3ED', 50: '#F4FAF7' },
+            sahara: { 400: '#E7C882', 500: '#C89B54', 600: '#9F7430', 100: '#FBF5EA' },
+            cream: '#F7F4EE',
           },
           fontFamily: {
             sans: ['Tajawal', 'sans-serif'],
             display: ['Cairo', 'sans-serif'],
+            royal: ['Amiri', 'serif'],
           },
         },
       },
     };
   </script>
-
-  <style>
-    body { font-family: 'Tajawal', sans-serif; background-color: #FAF8F4; color: #0F231A; }
-    h1, h2, h3, h4, .font-display { font-family: 'Cairo', sans-serif; }
-    .font-royal-ar { font-family: 'Amiri', serif; }
-    .gold-foil-text {
-      background: linear-gradient(135deg, #FFF3C4 0%, #E5B95C 28%, #B8862D 52%, #F6DC93 76%, #9E6E1E 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      filter: drop-shadow(0 2px 10px rgba(200, 155, 84, 0.28));
-    }
-    .silver-foil-text {
-      background: linear-gradient(135deg, #FFFFFF 0%, #D1D8D4 35%, #8E9B94 60%, #F3F6F4 85%, #9AA6A0 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      filter: drop-shadow(0 2px 8px rgba(255, 255, 255, 0.16));
-    }
-    .gold-border-glow {
-      box-shadow: 0 0 0 1px rgba(200, 155, 84, 0.35), 0 24px 60px -15px rgba(4, 20, 13, 0.55);
-    }
-    .glass-nav {
-      background: rgba(250, 248, 244, 0.88);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-    }
-    .shimmer-btn {
-      position: relative;
-      overflow: hidden;
-    }
-    .shimmer-btn::after {
-      content: '';
-      position: absolute;
-      top: 0; left: -120%;
-      width: 60%; height: 100%;
-      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.28), transparent);
-      transform: skewX(-20deg);
-      animation: shimmer 3.2s infinite;
-    }
-    @keyframes shimmer {
-      0% { left: -120%; }
-      45%, 100% { left: 160%; }
-    }
-    .card-hover {
-      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
-    }
-    .card-hover:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 24px 48px -12px rgba(10, 46, 32, 0.14);
-    }
-    .filter-btn.active {
-      background-color: #0A2E20;
-      color: #FFFFFF;
-      border-color: #0A2E20;
-    }
-  </style>
+  <link rel="stylesheet" href="assets/css/wahat-pro.css" />
 </head>
-<body class="pb-20 md:pb-0 antialiased selection:bg-oasis-900 selection:text-white">
+<body class="font-sans pb-20 md:pb-0">
 
-  <!-- TOP ANNOUNCEMENT BAR -->
-  <div class="bg-oasis-950 text-white text-xs sm:text-sm py-2 px-4 text-center">
-    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
-      <span class="inline-flex items-center gap-1.5 text-sahara-500 font-bold">
-        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-        مفتوح طيلة الأسبوع — حد السوالم (طريق أزمور)
-      </span>
-      <span class="text-white/60 hidden sm:inline">|</span>
-      <span class="text-white/90">توصيل وغرس مباشر: حد السوالم • دار بوعزة • بوسكورة • طماريس • الدار البيضاء</span>
+  <!-- TOP UTILITY BAR -->
+  <div class="bg-oasis-950 text-white/80 text-xs py-2.5 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-5">
+        <span class="inline-flex items-center gap-2"><i class="fa fa-map-marker text-sahara-500"></i> طريق أزمور، حد السوالم — الدار البيضاء الكبرى</span>
+        <span class="hidden md:inline-flex items-center gap-2"><i class="fa fa-clock-o text-sahara-500"></i> مفتوح طيلة الأسبوع: 08:00 - 19:00</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="tel:+212635676716" dir="ltr" class="hover:text-sahara-400 transition font-bold"><i class="fa fa-phone text-sahara-500 mr-1.5"></i>06 35 67 67 16</a>
+        <span class="text-white/25">|</span>
+        <a href="fr.html" class="font-bold text-sahara-400 hover:text-white transition">Version Française</a>
+      </div>
     </div>
   </div>
 
-  <!-- GLASSMORPHIC NAVBAR -->
-  <header class="sticky top-0 z-50 glass-nav border-b border-oasis-900/10">
+  <!-- STICKY ARCHITECTURAL NAVBAR -->
+  <header id="main-nav" class="sticky top-0 z-50 pro-nav text-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
-      <!-- Brand -->
-      <a href="#" class="flex items-center gap-3 group">
-        <img src="assets/images/logo/logo_opt.png" alt="شعار منبت واحة زاكورة" class="w-12 h-12 rounded-xl object-contain bg-white p-1 shadow-sm border border-oasis-900/10" />
+      <a href="#" class="flex items-center gap-3.5">
+        <img src="assets/images/logo/logo_opt.png" alt="منبت واحة زاكورة" class="w-12 h-12 rounded-xl bg-white p-1 object-contain shadow-md" />
         <div>
-          <div class="font-display font-extrabold text-lg sm:text-xl text-oasis-900 leading-tight">منبت واحة زاكورة</div>
-          <div class="text-xs text-sahara-600 font-bold">عمر • آيت بعمران — حد السوالم</div>
+          <div class="font-display font-extrabold text-lg sm:text-xl tracking-wide text-white leading-tight">منبت واحة زاكورة</div>
+          <div class="text-[11px] text-sahara-400 font-bold">آيت بعمران الصحراء المغربية • حد السوالم</div>
         </div>
       </a>
 
-      <!-- Desktop Links -->
-      <nav class="hidden lg:flex items-center gap-7 text-sm font-bold text-oasis-900/80">
-        <a href="#services" class="hover:text-oasis-900 transition">الخدمات والتشييد</a>
-        <a href="#catalog" class="hover:text-oasis-900 transition">تشكيلة المشتل</a>
-        <a href="#real-nursery" class="hover:text-oasis-900 transition">صور حقيقية للمنبت</a>
-        <a href="#projects" class="hover:text-oasis-900 transition">مشاريعنا</a>
-        <a href="#quote" class="hover:text-oasis-900 transition">تسعيرة سريعة</a>
+      <nav class="hidden lg:flex items-center gap-8 text-sm font-bold text-white/85">
+        <a href="#heritage" class="hover:text-sahara-400 transition">عن المنبت</a>
+        <a href="#services" class="hover:text-sahara-400 transition">خدماتنا</a>
+        <a href="#catalog" class="hover:text-sahara-400 transition">تشكيلة الأغراس</a>
+        <a href="#process" class="hover:text-sahara-400 transition">منهجية العمل</a>
+        <a href="#portfolio" class="hover:text-sahara-400 transition">أعمالنا وصور حقيقية</a>
+        <a href="#quote" class="hover:text-sahara-400 transition">تسعيرة سريعة</a>
       </nav>
 
-      <!-- Actions -->
       <div class="flex items-center gap-2.5">
-        <a href="fr.html" class="px-3 py-2 rounded-xl border border-oasis-900/15 text-xs font-bold text-oasis-900 hover:bg-oasis-900 hover:text-white transition">
-          FR
-        </a>
-        <a href="tel:+212635676716" dir="ltr" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-sahara-100 text-oasis-900 text-sm font-extrabold border border-sahara-500/30 hover:bg-sahara-500 hover:text-white transition">
-          06 35 67 67 16
-        </a>
-        <a href="https://wa.me/212635676716?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A3%D8%AE%D9%8A%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%BA%D8%B1%D8%B3%20%D9%88%D8%A7%D9%84%D8%B4%D8%AA%D9%84%D8%A7%D8%AA" target="_blank" rel="noopener" class="shimmer-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-oasis-900 text-white text-sm font-bold shadow-lg shadow-oasis-900/20 hover:bg-oasis-800 transition">
-          <span>واتساب مباشر</span>
+        <a href="fr.html" class="lg:hidden px-3 py-2 rounded-lg border border-white/20 text-xs font-bold hover:bg-white/10">FR</a>
+        <a href="https://wa.me/212635676716?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A3%D8%AE%D9%8A%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%BA%D8%B1%D8%B3" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-sahara-500 text-oasis-950 font-display font-extrabold text-sm hover:bg-sahara-400 transition shadow-lg">
+          <i class="fa fa-whatsapp text-base"></i>
+          <span>واتساب عمر</span>
         </a>
       </div>
     </div>
   </header>
 
-  <!-- CINEMATIC BEHANCE-GRADE HERO SECTION -->
-  <section class="relative overflow-hidden bg-oasis-950 text-white pt-12 pb-20 lg:pt-16 lg:pb-24">
-    <div class="absolute inset-0 opacity-35">
-      <img src="assets/images/design/hero_luxury_oasis.jpg" alt="تصميم حديقة فيلا مغربية فاخرة" class="w-full h-full object-cover" />
-    </div>
-    <div class="absolute inset-0 bg-gradient-to-l from-oasis-950 via-oasis-950/90 to-oasis-950/55"></div>
-
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-        <!-- Hero Copy -->
-        <div class="lg:col-span-7 space-y-6">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-sahara-500/40 backdrop-blur-md text-sahara-500 text-xs sm:text-sm font-bold">
-            <span>✦</span>
-            <span>منبت واحة زاكورة — خبرة آيت بعمران والصحراء المغربية بحد السوالم</span>
-          </div>
-
-          <h1 class="font-display font-black text-3xl sm:text-5xl lg:text-[54px] leading-[1.24]">
-            تشييد وتهيئة <span class="gold-foil-text font-royal-ar text-4xl sm:text-6xl">الضيعات الخضراء</span> والفيلات بأجود الأغراس
-          </h1>
-
-          <p class="text-base sm:text-lg text-white/80 leading-relaxed">
-            بإدارة <strong class="text-white">عمر</strong> في حد السوالم: نوفر لكم مباشرة من منبتنا <strong class="text-sahara-500">التين الشوكي الهندية المقاومة</strong>، <strong>النخيل الملكي والمجهول</strong>، <strong>أشجار الزيتون المعمرة</strong>، <strong>أسيجة السرو</strong>، والتربة الخصبة مع خدمة الغرس والتهيئة المتكاملة.
-          </p>
-
-          <!-- CTAs -->
-          <div class="flex flex-wrap items-center gap-3.5 pt-1">
-            <a href="#quote" class="shimmer-btn inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-gradient-to-l from-sahara-500 to-sahara-600 text-oasis-950 font-display font-black text-base shadow-xl shadow-sahara-500/25 hover:brightness-110 transition">
-              <span>اطلب تسعيرة مشروعك الآن</span>
-              <span>←</span>
-            </a>
-            <a href="tel:+212635676716" dir="ltr" class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-white/10 border border-white/25 text-white font-display font-extrabold text-base backdrop-blur-md hover:bg-white/20 transition">
-              <span>📞 06 35 67 67 16</span>
-            </a>
-          </div>
-
-          <!-- Trust Metrics -->
-          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/15">
-            <div>
-              <div class="font-display font-black text-2xl sm:text-3xl gold-foil-text">+15 سنة</div>
-              <div class="text-xs sm:text-sm text-white/70 font-medium">خبرة في الغرس والواحات</div>
-            </div>
-            <div>
-              <div class="font-display font-black text-2xl sm:text-3xl silver-foil-text">+250</div>
-              <div class="text-xs sm:text-sm text-white/70 font-medium">ضيعة وفيلا مهيأة</div>
-            </div>
-            <div>
-              <div class="font-display font-black text-2xl sm:text-3xl gold-foil-text">100%</div>
-              <div class="text-xs sm:text-sm text-white/70 font-medium">شتلات قوية ومضمونة</div>
+  <!-- FULL-BLEED CINEMA HERO SLIDER (SWIPER) -->
+  <section class="relative bg-oasis-950 text-white">
+    <div class="swiper hero-swiper" id="heroSwiper">
+      <div class="swiper-wrapper">
+        <!-- Slide 1 -->
+        <div class="swiper-slide relative flex items-center">
+          <div class="hero-slide-bg" style="background-image: url('assets/images/design/hero_luxury_oasis.jpg');"></div>
+          <div class="absolute inset-0 hero-overlay-rtl"></div>
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="max-w-2xl space-y-6">
+              <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 border border-sahara-500/40 backdrop-blur-md text-xs sm:text-sm font-bold text-sahara-400">
+                <i class="fa fa-certificate"></i>
+                <span>بإدارة عمر • خبرة +15 سنة من آيت بعمران وزاكورة</span>
+              </div>
+              <h1 class="font-display font-black text-4xl sm:text-5xl lg:text-6xl leading-[1.18]">
+                تشييد وتهيئة <span class="gold-text font-royal">الضيعات الخضراء</span> والفيلات الفاخرة
+              </h1>
+              <p class="text-base sm:text-lg text-white/80 leading-relaxed">
+                نجمع بين أصالة واحات الجنوب المغربي والهندسة العصرية للحدائق: توريد وغرس النخيل، الزيتون المعمر، أسيجة السرو، وشبكات السقي الذكية بحد السوالم، بوسكورة ودار بوعزة.
+              </p>
+              <div class="flex flex-wrap items-center gap-4 pt-2">
+                <a href="#quote" class="inline-flex items-center gap-2.5 px-7 py-4 rounded-lg bg-sahara-500 text-oasis-950 font-display font-black text-base hover:bg-white transition">
+                  <span>اطلب معاينة وتسعيرة مجانية</span>
+                  <i class="fa fa-arrow-left"></i>
+                </a>
+                <a href="tel:+212635676716" dir="ltr" class="inline-flex items-center gap-2.5 px-6 py-4 rounded-lg border border-white/30 bg-white/5 backdrop-blur-md text-white font-display font-bold text-base hover:bg-white/15 transition">
+                  <i class="fa fa-phone text-sahara-400"></i>
+                  <span>06 35 67 67 16</span>
+                </a>
+              </div>
             </div>
           </div>
         </div>
 
-        <!-- Hero Visual Card with 3D Gold/Silver Crest -->
-        <div class="lg:col-span-5">
-          <div class="relative rounded-3xl overflow-hidden gold-border-glow bg-oasis-900/70 backdrop-blur-xl p-3">
-            <div class="relative rounded-2xl overflow-hidden aspect-[4/3]">
-              <img src="assets/images/real/nursery_entrance.jpg" alt="واجهة منبت واحة زاكورة الحقيقية بحد السوالم - 0635676716" class="w-full h-full object-cover" />
-              <div class="absolute inset-0 bg-gradient-to-t from-oasis-950/85 via-transparent to-transparent"></div>
-              <div class="absolute bottom-4 right-4 left-4 flex items-center justify-between gap-3">
-                <div class="text-white">
-                  <span class="inline-block px-2.5 py-0.5 rounded-md bg-sahara-500 text-oasis-950 text-[11px] font-extrabold mb-1">صورة حقيقية • حد السوالم</span>
-                  <div class="font-display font-bold text-sm sm:text-base">منبت واحة زاكورة — 06 35 67 67 16</div>
-                </div>
-                <img src="assets/images/design/gold_silver_crest.jpg" alt="شعار ذهبي وفضي" class="w-14 h-14 rounded-xl object-cover border border-sahara-500/50 shadow-lg shrink-0" />
+        <!-- Slide 2 -->
+        <div class="swiper-slide relative flex items-center">
+          <div class="hero-slide-bg" style="background-image: url('assets/images/design/figuier_luxury_visual.jpg');"></div>
+          <div class="absolute inset-0 hero-overlay-rtl"></div>
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="max-w-2xl space-y-6">
+              <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 border border-sahara-500/40 backdrop-blur-md text-xs sm:text-sm font-bold text-sahara-400">
+                <i class="fa fa-leaf"></i>
+                <span>تخصصنا الأصيل — آيت بعمران الصحراء المغربية</span>
+              </div>
+              <h2 class="font-display font-black text-4xl sm:text-5xl lg:text-6xl leading-[1.18]">
+                زراعة وتوريد <span class="gold-text font-royal">التين الشوكي الهندية</span> المقاومة
+              </h2>
+              <p class="text-base sm:text-lg text-white/80 leading-relaxed">
+                نوفر للضيعات الفلاحية والمستثمرين شتلات التين الشوكي الهندية الأصيلة عالية الإنتاجية والمقاومة للجفاف والحشرة القرمزية، مع المواكبة في الغرس.
+              </p>
+              <div class="flex flex-wrap items-center gap-4 pt-2">
+                <a href="https://wa.me/212635676716?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%B4%D8%AA%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D9%8A%D9%86%20%D8%A7%D9%84%D8%B4%D9%88%D9%83%D9%8A" target="_blank" class="inline-flex items-center gap-2.5 px-7 py-4 rounded-lg bg-sahara-500 text-oasis-950 font-display font-black text-base hover:bg-white transition">
+                  <span>اطلب كمية التين الشوكي</span>
+                  <i class="fa fa-whatsapp"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="swiper-slide relative flex items-center">
+          <div class="hero-slide-bg" style="background-image: url('assets/images/banner/hero_palms.jpg');"></div>
+          <div class="absolute inset-0 hero-overlay-rtl"></div>
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="max-w-2xl space-y-6">
+              <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 border border-sahara-500/40 backdrop-blur-md text-xs sm:text-sm font-bold text-sahara-400">
+                <i class="fa fa-truck"></i>
+                <span>نقل بالرافعة وغرس احترافي بجميع أنحاء المغرب</span>
+              </div>
+              <h2 class="font-display font-black text-4xl sm:text-5xl lg:text-6xl leading-[1.18]">
+                نخيل واشنطونيا <span class="gold-text font-royal">والمجهول والزيتون المعمر</span>
+              </h2>
+              <p class="text-base sm:text-lg text-white/80 leading-relaxed">
+                من 1.5 متر حتى 6 أمتار: شحن آمن، تربة خصبة، وخبراء غرس يضمنون نجاح واستقرار أشجاركم منذ اليوم الأول.
+              </p>
+              <div class="flex flex-wrap items-center gap-4 pt-2">
+                <a href="#catalog" class="inline-flex items-center gap-2.5 px-7 py-4 rounded-lg bg-sahara-500 text-oasis-950 font-display font-black text-base hover:bg-white transition">
+                  <span>استكشف تشكيلة المشتل</span>
+                  <i class="fa fa-arrow-left"></i>
+                </a>
               </div>
             </div>
           </div>
         </div>
       </div>
+
+      <!-- Slider Controls -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        <div class="absolute bottom-8 left-4 sm:left-6 lg:left-8 z-20 flex items-center gap-3">
+          <button class="pro-swiper-btn hero-prev" aria-label="السابق"><i class="fa fa-angle-right text-xl"></i></button>
+          <button class="pro-swiper-btn hero-next" aria-label="التالي"><i class="fa fa-angle-left text-xl"></i></button>
+        </div>
+      </div>
+      <div class="swiper-pagination !bottom-8"></div>
     </div>
   </section>
 
-  <!-- BENTO SERVICES SECTION -->
-  <section id="services" class="py-16 bg-white border-y border-oasis-900/10">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-2xl mb-12">
-        <span class="text-sahara-600 font-bold text-sm uppercase tracking-wider">تخصصنا في منبت واحة زاكورة</span>
-        <h2 class="font-display font-black text-3xl sm:text-4xl text-oasis-950 mt-2">
-          خدمات متكاملة من المشتل إلى الضيعة والفيلا
-        </h2>
-      </div>
+  <!-- ARCHITECTURAL MARQUEE TICKER -->
+  <div class="bg-oasis-900 text-sahara-400 py-3.5 border-y border-sahara-500/25 overflow-hidden">
+    <div class="marquee-track font-display font-bold text-sm tracking-wide flex items-center gap-10">
+      <span><i class="fa fa-star-o ml-2"></i>منبت واحة زاكورة — حد السوالم</span>
+      <span><i class="fa fa-star-o ml-2"></i>تشييد وتهيئة الضيعات الخضراء</span>
+      <span><i class="fa fa-star-o ml-2"></i>زراعة التين الشوكي الهندية — آيت بعمران</span>
+      <span><i class="fa fa-star-o ml-2"></i>نخيل واشنطونيا وتمر المجهول</span>
+      <span><i class="fa fa-star-o ml-2"></i>أشجار الزيتون المعمرة والمنحوتة</span>
+      <span><i class="fa fa-star-o ml-2"></i>بوسكورة • دار بوعزة • طماريس • الدار البيضاء</span>
+      <span><i class="fa fa-star-o ml-2"></i>منبت واحة زاكورة — حد السوالم</span>
+      <span><i class="fa fa-star-o ml-2"></i>تشييد وتهيئة الضيعات الخضراء</span>
+      <span><i class="fa fa-star-o ml-2"></i>زراعة التين الشوكي الهندية — آيت بعمران</span>
+      <span><i class="fa fa-star-o ml-2"></i>نخيل واشنطونيا وتمر المجهول</span>
+    </div>
+  </div>
 
-      <div class="grid md:grid-cols-12 gap-5">
-        <!-- Bento Card 1 (Wide) -->
-        <div class="md:col-span-7 rounded-3xl bg-oasis-900 text-white p-7 sm:p-8 relative overflow-hidden card-hover">
-          <div class="relative z-10 max-w-lg">
-            <span class="inline-block px-3 py-1 rounded-full bg-sahara-500/20 text-sahara-500 text-xs font-bold mb-4">الأكثر طلباً في حد السوالم وبوسكورة</span>
-            <h3 class="font-display font-extrabold text-2xl sm:text-3xl mb-3">تشييد وتهيئة الضيعات الخضراء والفيلات</h3>
-            <p class="text-white/80 text-sm sm:text-base leading-relaxed mb-6">
-              تخطيط كامل للحدائق والضيعات: تسوية التربة، غرس النخيل الكبير والزيتون المعمر، زراعة العشب الطبيعي، وتركيب شبكات السقي بالتنقيط الأوتوماتيكية.
-            </p>
-            <a href="https://wa.me/212635676716?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1%D8%A9%20%D9%84%D8%AA%D9%87%D9%8A%D8%A6%D8%A9%20%D8%B6%D9%8A%D8%B9%D8%A9%20%D8%A3%D9%88%20%D9%81%D9%8A%D9%84%D8%A7" target="_blank" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-sahara-500 text-oasis-950 font-bold text-sm hover:bg-white transition">
-              استشارة ومعاينة ميدانية ←
+  <!-- HERITAGE / ABOUT SPLIT (LAYERED EDITORIAL) -->
+  <section id="heritage" class="py-20 lg:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        <!-- Layered Visuals -->
+        <div class="lg:col-span-6 relative gsap-reveal">
+          <div class="rounded-2xl overflow-hidden shadow-2xl border border-oasis-900/10 aspect-[4/3]">
+            <img src="assets/images/real/nursery_entrance.jpg" alt="بوابة منبت واحة زاكورة بحد السوالم" class="w-full h-full object-cover cursor-pointer" onclick="openLightbox(this.src, this.alt)" />
+          </div>
+          <div class="hidden sm:block absolute -bottom-8 -left-6 w-60 rounded-2xl overflow-hidden shadow-2xl border-4 border-cream">
+            <img src="assets/images/real/olive_bonsai_rosemary.jpg" alt="أشجار الزيتون المعمرة وإكليل الجبل" class="w-full h-44 object-cover cursor-pointer" onclick="openLightbox(this.src, this.alt)" />
+          </div>
+          <div class="absolute top-5 right-5 bg-oasis-950/90 backdrop-blur-md text-white px-5 py-3.5 rounded-xl border border-sahara-500/40 shadow-xl">
+            <div class="font-display font-black text-2xl text-sahara-400">+15 سنة</div>
+            <div class="text-xs text-white/80">من آيت بعمران إلى حد السوالم</div>
+          </div>
+        </div>
+
+        <!-- Editorial Copy -->
+        <div class="lg:col-span-6 space-y-6 gsap-reveal">
+          <div class="text-xs font-extrabold uppercase tracking-widest text-sahara-600 flex items-center gap-2">
+            <span class="w-8 h-[2px] bg-sahara-500 inline-block"></span>
+            <span>هوية وتراث منبت واحة زاكورة</span>
+          </div>
+          <h2 class="font-display font-black text-3xl sm:text-4xl lg:text-[42px] text-oasis-950 leading-tight">
+            جودة المشتل الأصيل مباشرة إلى <span class="text-oasis-700">فيلاك أو ضيعتك</span> دون وسطاء
+          </h2>
+          <p class="text-base text-oasis-900/75 leading-relaxed">
+            في قلب حد السوالم، يشرف <strong>عمر</strong> شخصياً على اختيار وتربية كل شتلة وشجرة. نستمد خبرتنا من تقاليد الزراعة الصحراوية في <strong>زاكورة وآيت بعمران</strong> لنقدم لكم نباتات قوية متأقلمة مع مناخ الساحل الأطلسي وضواحي الدار البيضاء.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-4 pt-2">
+            <div class="flex items-start gap-3 p-4 rounded-xl bg-white border border-oasis-900/10">
+              <i class="fa fa-check-circle text-oasis-700 text-lg mt-0.5"></i>
+              <div>
+                <div class="font-display font-bold text-sm text-oasis-950">أسعار المشتل المباشرة</div>
+                <div class="text-xs text-oasis-900/65 mt-0.5">توريد بالجملة والتقسيط بدون وسطاء</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-3 p-4 rounded-xl bg-white border border-oasis-900/10">
+              <i class="fa fa-check-circle text-oasis-700 text-lg mt-0.5"></i>
+              <div>
+                <div class="font-display font-bold text-sm text-oasis-950">فريق غرس وتجهيز محترف</div>
+                <div class="text-xs text-oasis-900/65 mt-0.5">توصيل، حفر، تسميد وشبكات الري</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-3 flex flex-wrap items-center gap-4">
+            <a href="#quote" class="px-7 py-3.5 rounded-lg bg-oasis-900 text-white font-display font-bold text-sm hover:bg-oasis-800 transition shadow-lg">
+              احصل على استشارة مجانية
+            </a>
+            <a href="tel:+212635676716" dir="ltr" class="font-display font-extrabold text-base text-oasis-900 hover:text-sahara-600 transition">
+              <i class="fa fa-phone-square text-sahara-600 ml-1"></i> 06 35 67 67 16
             </a>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
 
-        <!-- Bento Card 2 (Prickly Pear Specialty from Banner!) -->
-        <div class="md:col-span-5 rounded-3xl overflow-hidden relative bg-oasis-950 text-white p-7 sm:p-8 card-hover">
-          <img src="assets/images/design/figuier_luxury_visual.jpg" alt="زراعة التين الشوكي الهندية - آيت بعمران" class="absolute inset-0 w-full h-full object-cover opacity-40" />
-          <div class="relative z-10">
-            <span class="inline-block px-3 py-1 rounded-full bg-sahara-500 text-oasis-950 text-xs font-extrabold mb-3">تخصص آيت بعمران</span>
-            <h3 class="font-display font-extrabold text-xl sm:text-2xl text-white mb-2">زراعة التين الشوكي الهندية</h3>
-            <p class="text-white/85 text-sm sm:text-base leading-relaxed mb-4">
-              توريد وغرس شتلات <strong>التين الشوكي الهندية الأصيلة</strong> المقاومة، بخبرة أجدادنا في <strong>آيت بعمران</strong>، للضيعات الفلاحية والأسيجة الطبيعية.
-            </p>
-            <span class="text-xs font-extrabold text-sahara-500">✓ متوفرة بكميات الجملة والتقسيط</span>
+  <!-- NUMBERED ARCHITECTURAL SERVICES (01 - 06) -->
+  <section id="services" class="py-20 bg-white border-y border-oasis-900/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+        <div>
+          <div class="text-xs font-extrabold text-sahara-600 mb-2 flex items-center gap-2">
+            <span class="w-8 h-[2px] bg-sahara-500 inline-block"></span>
+            <span>خدماتنا المتخصصة</span>
           </div>
+          <h2 class="font-display font-black text-3xl sm:text-4xl text-oasis-950">حلول هندسية وزراعية متكاملة</h2>
+        </div>
+        <p class="text-sm text-oasis-900/70 max-w-md">نغطي جميع مراحل تهيئة المساحات الخضراء من دراسة التربة حتى الغرس والصيانة الدورية.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="service-arch-card p-8 rounded-2xl gsap-reveal">
+          <div class="flex items-center justify-between mb-6">
+            <div class="w-12 h-12 rounded-xl bg-oasis-50 text-oasis-800 flex items-center justify-center text-xl border border-oasis-900/10"><i class="fa fa-pagelines"></i></div>
+            <span class="font-display font-black text-3xl text-oasis-900/10">01</span>
+          </div>
+          <h3 class="font-display font-extrabold text-xl text-oasis-950 mb-2.5">تشييد وتهيئة الضيعات الخضراء</h3>
+          <p class="text-sm text-oasis-900/70 leading-relaxed">تصميم وتنفيذ حدائق الفيلات والضيعات الكبرى ببوسكورة، دار بوعزة وحد السوالم، من تسوية الأرض إلى الغرس النهائي.</p>
         </div>
 
-        <!-- Bento Card 3 -->
-        <div class="md:col-span-4 rounded-3xl bg-cream border border-oasis-900/10 p-6 sm:p-7 card-hover">
-          <div class="text-3xl mb-3">🌴</div>
-          <h3 class="font-display font-bold text-xl text-oasis-950 mb-2">النخيل والزيتون المعمر</h3>
-          <p class="text-sm text-oasis-900/70 leading-relaxed">
-            نخيل واشنطونيا بمختلف الأطوال، نخيل التمر المجهول من زاكورة، وأشجار زيتون معمرة ومنحوتة للواجهات الفاخرة.
-          </p>
+        <div class="service-arch-card p-8 rounded-2xl gsap-reveal">
+          <div class="flex items-center justify-between mb-6">
+            <div class="w-12 h-12 rounded-xl bg-sahara-100 text-sahara-600 flex items-center justify-center text-xl border border-sahara-500/30"><i class="fa fa-sun-o"></i></div>
+            <span class="font-display font-black text-3xl text-oasis-900/10">02</span>
+          </div>
+          <h3 class="font-display font-extrabold text-xl text-oasis-950 mb-2.5">زراعة التين الشوكي الهندية</h3>
+          <p class="text-sm text-oasis-900/70 leading-relaxed">شتلات التين الشوكي الهندية الأصيلة المقاومة بخبرة آيت بعمران، متوفرة للمشاريع الفلاحية والأسيجة الطبيعية.</p>
         </div>
 
-        <!-- Bento Card 4 -->
-        <div class="md:col-span-4 rounded-3xl bg-cream border border-oasis-900/10 p-6 sm:p-7 card-hover">
-          <div class="text-3xl mb-3">🌲</div>
-          <h3 class="font-display font-bold text-xl text-oasis-950 mb-2">أسيجة السرو والأشجار المثمرة</h3>
-          <p class="text-sm text-oasis-900/70 leading-relaxed">
-            آلاف شتلات السرو (Cyprès/Thuja) لتسييج الضيعات، إضافة إلى الحوامض، التين، الرمان، والأشجار الظلية الجاهزة في أصص كبيرة.
-          </p>
+        <div class="service-arch-card p-8 rounded-2xl gsap-reveal">
+          <div class="flex items-center justify-between mb-6">
+            <div class="w-12 h-12 rounded-xl bg-oasis-50 text-oasis-800 flex items-center justify-center text-xl border border-oasis-900/10"><i class="fa fa-tree"></i></div>
+            <span class="font-display font-black text-3xl text-oasis-900/10">03</span>
+          </div>
+          <h3 class="font-display font-extrabold text-xl text-oasis-950 mb-2.5">توريد وغرس النخيل والزيتون</h3>
+          <p class="text-sm text-oasis-900/70 leading-relaxed">نخيل واشنطونيا ونخيل المجهول بمختلف الأطوال، مع أشجار الزيتون المعمرة المنحوتة للواجهات والمداخل.</p>
         </div>
 
-        <!-- Bento Card 5 -->
-        <div class="md:col-span-4 rounded-3xl bg-cream border border-oasis-900/10 p-6 sm:p-7 card-hover">
-          <div class="text-3xl mb-3">🪴</div>
-          <h3 class="font-display font-bold text-xl text-oasis-950 mb-2">الديكورات والتربة الخصبة</h3>
-          <p class="text-sm text-oasis-900/70 leading-relaxed">
-            أكياس التربة الزراعية الغنية (Terreau)، الصبار والديكورات الحجرية والصحراوية لتزيين الممرات والمسابح.
-          </p>
+        <div class="service-arch-card p-8 rounded-2xl gsap-reveal">
+          <div class="flex items-center justify-between mb-6">
+            <div class="w-12 h-12 rounded-xl bg-oasis-50 text-oasis-800 flex items-center justify-center text-xl border border-oasis-900/10"><i class="fa fa-shield"></i></div>
+            <span class="font-display font-black text-3xl text-oasis-900/10">04</span>
+          </div>
+          <h3 class="font-display font-extrabold text-xl text-oasis-950 mb-2.5">أسيجة السرو والأشجار المثمرة</h3>
+          <p class="text-sm text-oasis-900/70 leading-relaxed">توفير آلاف شتلات السرو لتسييج الضيعات ومصدات الرياح، مع تشكيلة غنية من الأشجار المثمرة الجاهزة للغرس.</p>
+        </div>
+
+        <div class="service-arch-card p-8 rounded-2xl gsap-reveal">
+          <div class="flex items-center justify-between mb-6">
+            <div class="w-12 h-12 rounded-xl bg-oasis-50 text-oasis-800 flex items-center justify-center text-xl border border-oasis-900/10"><i class="fa fa-tint"></i></div>
+            <span class="font-display font-black text-3xl text-oasis-900/10">05</span>
+          </div>
+          <h3 class="font-display font-extrabold text-xl text-oasis-950 mb-2.5">العشب الطبيعي وشبكات السقي</h3>
+          <p class="text-sm text-oasis-900/70 leading-relaxed">زراعة الكازون الطبيعي وتمديد شبكات الري الأوتوماتيكية والتنقيط الاقتصادي لترشيد استهلاك المياه.</p>
+        </div>
+
+        <div class="service-arch-card p-8 rounded-2xl gsap-reveal">
+          <div class="flex items-center justify-between mb-6">
+            <div class="w-12 h-12 rounded-xl bg-oasis-50 text-oasis-800 flex items-center justify-center text-xl border border-oasis-900/10"><i class="fa fa-cubes"></i></div>
+            <span class="font-display font-black text-3xl text-oasis-900/10">06</span>
+          </div>
+          <h3 class="font-display font-extrabold text-xl text-oasis-950 mb-2.5">الديكورات والتربة الخصبة</h3>
+          <p class="text-sm text-oasis-900/70 leading-relaxed">توفير أكياس التربة الزراعية الغنية (Terreau)، الأحواض التزيينية، الصباريات وتنسيق الممرات الحجرية.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- FILTERABLE NURSERY CATALOG -->
-  <section id="catalog" class="py-16">
+  <!-- FILTERABLE CATALOG WITH LIGHTBOX -->
+  <section id="catalog" class="py-20">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
         <div>
-          <span class="text-sahara-600 font-bold text-sm">مباشرة من منبت حد السوالم</span>
-          <h2 class="font-display font-black text-3xl sm:text-4xl text-oasis-950 mt-1">
-            تشكيلة الأغراس والأشجار المتوفرة حالياً
-          </h2>
+          <div class="text-xs font-extrabold text-sahara-600 mb-2 flex items-center gap-2">
+            <span class="w-8 h-[2px] bg-sahara-500 inline-block"></span>
+            <span>تشكيلة المشتل الحقيقية</span>
+          </div>
+          <h2 class="font-display font-black text-3xl sm:text-4xl text-oasis-950">اختر أغراسك مباشرة من حد السوالم</h2>
         </div>
 
-        <!-- Filter Buttons -->
         <div class="flex flex-wrap gap-2" id="catalog-filters">
-          <button data-filter="all" class="filter-btn active px-4 py-2 rounded-xl border border-oasis-900/15 text-sm font-bold transition">الكل</button>
-          <button data-filter="olives" class="filter-btn px-4 py-2 rounded-xl border border-oasis-900/15 text-sm font-bold bg-white transition">الزيتون والمثمرة</button>
-          <button data-filter="palms" class="filter-btn px-4 py-2 rounded-xl border border-oasis-900/15 text-sm font-bold bg-white transition">النخيل</button>
-          <button data-filter="hedges" class="filter-btn px-4 py-2 rounded-xl border border-oasis-900/15 text-sm font-bold bg-white transition">الأسيجة والتين الشوكي</button>
-          <button data-filter="decor" class="filter-btn px-4 py-2 rounded-xl border border-oasis-900/15 text-sm font-bold bg-white transition">الزينة والتربة</button>
+          <button data-filter="all" class="filter-tab active px-4 py-2.5 rounded-lg border border-oasis-900/15 text-xs sm:text-sm font-bold transition">الكل</button>
+          <button data-filter="olives" class="filter-tab px-4 py-2.5 rounded-lg border border-oasis-900/15 bg-white text-xs sm:text-sm font-bold transition">الزيتون والمثمرة</button>
+          <button data-filter="palms" class="filter-tab px-4 py-2.5 rounded-lg border border-oasis-900/15 bg-white text-xs sm:text-sm font-bold transition">النخيل</button>
+          <button data-filter="hedges" class="filter-tab px-4 py-2.5 rounded-lg border border-oasis-900/15 bg-white text-xs sm:text-sm font-bold transition">السرو والتين الشوكي</button>
+          <button data-filter="decor" class="filter-tab px-4 py-2.5 rounded-lg border border-oasis-900/15 bg-white text-xs sm:text-sm font-bold transition">التربة والزينة</button>
         </div>
       </div>
 
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="catalog-grid">
-        <!-- Item 1: Real Olive Bonsai + Rosemary -->
-        <article data-cat="olives" class="catalog-item rounded-3xl bg-white border border-oasis-900/10 overflow-hidden card-hover flex flex-col">
-          <div class="relative h-64 overflow-hidden">
-            <img src="assets/images/real/olive_bonsai_rosemary.jpg" alt="أشجار الزيتون المعمرة وإكليل الجبل" class="w-full h-full object-cover" />
-            <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-oasis-900 text-white text-xs font-bold">صورة حقيقية</span>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7" id="catalog-grid">
+        <article data-cat="olives" class="catalog-card rounded-2xl bg-white border border-oasis-900/10 overflow-hidden shadow-sm flex flex-col">
+          <div class="relative h-64 overflow-hidden cursor-pointer" onclick="openLightbox('assets/images/real/olive_bonsai_rosemary.jpg', 'أشجار الزيتون المعمرة وإكليل الجبل')">
+            <img src="assets/images/real/olive_bonsai_rosemary.jpg" alt="أشجار الزيتون المعمرة" class="w-full h-full object-cover" />
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-md bg-oasis-950/85 text-white text-[11px] font-bold">صورة حقيقية</span>
+            <span class="absolute bottom-3 left-3 w-9 h-9 rounded-full bg-white/90 text-oasis-950 flex items-center justify-center shadow"><i class="fa fa-search-plus"></i></span>
           </div>
           <div class="p-6 flex-1 flex flex-col">
-            <h3 class="font-display font-extrabold text-xl text-oasis-950 mb-1.5">أشجار الزيتون المعمرة والمنحوتة</h3>
-            <p class="text-sm text-oasis-900/70 mb-4 flex-1">أشجار زيتون أصيلة بجذوع سميكة ومنحوتة في أحواض مجهزة، متوفرة مع شتلات إكليل الجبل (أزير).</p>
-            <a href="https://wa.me/212635676716?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%AB%D9%85%D9%86%20%D8%A3%D8%B4%D8%AC%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86%20%D8%A7%D9%84%D9%85%D8%B9%D9%85%D8%B1%D8%A9" target="_blank" class="w-full text-center py-3 rounded-xl bg-oasis-50 text-oasis-900 font-bold text-sm border border-oasis-900/15 hover:bg-oasis-900 hover:text-white transition">
-              اطلب الثمن عبر واتساب
+            <h3 class="font-display font-extrabold text-xl text-oasis-950 mb-1.5">الزيتون المعمر وإكليل الجبل</h3>
+            <p class="text-sm text-oasis-900/70 mb-5 flex-1">أشجار زيتون أصيلة بجذوع سميكة في أحواض مجهزة، مع شتلات أزير العطرية.</p>
+            <a href="https://wa.me/212635676716?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AB%D9%85%D9%86%20%D8%A3%D8%B4%D8%AC%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86%20%D8%A7%D9%84%D9%85%D8%B9%D9%85%D8%B1%D8%A9" target="_blank" class="w-full text-center py-3 rounded-lg bg-oasis-900 text-white font-bold text-sm hover:bg-sahara-500 hover:text-oasis-950 transition">
+              <i class="fa fa-whatsapp ml-1.5"></i> اطلب الثمن عبر واتساب
             </a>
           </div>
         </article>
 
-        <!-- Item 2: Real Cypress Hedges -->
-        <article data-cat="hedges" class="catalog-item rounded-3xl bg-white border border-oasis-900/10 overflow-hidden card-hover flex flex-col">
-          <div class="relative h-64 overflow-hidden">
-            <img src="assets/images/real/cypress_hedges_rows.jpg" alt="أسيجة السرو والعرعار لتسييج الضيعات" class="w-full h-full object-cover" />
-            <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-oasis-900 text-white text-xs font-bold">صورة حقيقية • بالجملة</span>
+        <article data-cat="hedges" class="catalog-card rounded-2xl bg-white border border-oasis-900/10 overflow-hidden shadow-sm flex flex-col">
+          <div class="relative h-64 overflow-hidden cursor-pointer" onclick="openLightbox('assets/images/real/cypress_hedges_rows.jpg', 'شتلات السرو لتسييج الضيعات')">
+            <img src="assets/images/real/cypress_hedges_rows.jpg" alt="شتلات السرو" class="w-full h-full object-cover" />
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-md bg-oasis-950/85 text-white text-[11px] font-bold">صورة حقيقية • بالجملة</span>
+            <span class="absolute bottom-3 left-3 w-9 h-9 rounded-full bg-white/90 text-oasis-950 flex items-center justify-center shadow"><i class="fa fa-search-plus"></i></span>
           </div>
           <div class="p-6 flex-1 flex flex-col">
             <h3 class="font-display font-extrabold text-xl text-oasis-950 mb-1.5">شتلات السرو وأسيجة الضيعات</h3>
-            <p class="text-sm text-oasis-900/70 mb-4 flex-1">أفضل حل طبيعي لتسييج الفيلات والضيعات الخضراء ومصدات الرياح بسرعة نمو عالية.</p>
-            <a href="https://wa.me/212635676716?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AB%D9%85%D9%86%20%D8%B4%D8%AA%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B3%D8%B1%D9%88%20%D9%84%D9%84%D8%AA%D8%B3%D9%8A%D9%8A%D8%AC" target="_blank" class="w-full text-center py-3 rounded-xl bg-oasis-50 text-oasis-900 font-bold text-sm border border-oasis-900/15 hover:bg-oasis-900 hover:text-white transition">
-              اطلب الثمن عبر واتساب
+            <p class="text-sm text-oasis-900/70 mb-5 flex-1">مخزون كبير من شتلات السرو لتسييج الفيلات والمزارع وحمايتها من الرياح.</p>
+            <a href="https://wa.me/212635676716?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AB%D9%85%D9%86%20%D8%B4%D8%AA%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B3%D8%B1%D9%88" target="_blank" class="w-full text-center py-3 rounded-lg bg-oasis-900 text-white font-bold text-sm hover:bg-sahara-500 hover:text-oasis-950 transition">
+              <i class="fa fa-whatsapp ml-1.5"></i> اطلب الثمن عبر واتساب
             </a>
           </div>
         </article>
 
-        <!-- Item 3: Real Large Potted Fruit & Shade Trees -->
-        <article data-cat="olives" class="catalog-item rounded-3xl bg-white border border-oasis-900/10 overflow-hidden card-hover flex flex-col">
-          <div class="relative h-64 overflow-hidden">
-            <img src="assets/images/real/large_potted_trees.jpg" alt="أشجار مثمرة وظلية في أصص كبيرة" class="w-full h-full object-cover" />
-            <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-oasis-900 text-white text-xs font-bold">صورة حقيقية</span>
-          </div>
-          <div class="p-6 flex-1 flex flex-col">
-            <h3 class="font-display font-extrabold text-xl text-oasis-950 mb-1.5">أشجار مثمرة وظلية كبيرة الحجم</h3>
-            <p class="text-sm text-oasis-900/70 mb-4 flex-1">أشجار مثمرة وظلية مزروعة في حاويات كبيرة وجاهزة للغرس الفوري في الحدائق والمزارع.</p>
-            <a href="https://wa.me/212635676716?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A3%D9%86%D9%88%D8%A7%D8%B9%20%D9%88%D8%A3%D8%AB%D9%85%D8%A7%D9%86%20%D8%A7%D9%84%D8%A3%D8%B4%D8%AC%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D8%AB%D9%85%D8%B1%D8%A9" target="_blank" class="w-full text-center py-3 rounded-xl bg-oasis-50 text-oasis-900 font-bold text-sm border border-oasis-900/15 hover:bg-oasis-900 hover:text-white transition">
-              اطلب الثمن عبر واتساب
-            </a>
-          </div>
-        </article>
-
-        <!-- Item 4: Real Agave / Prickly Pear / Desert Decor -->
-        <article data-cat="hedges" class="catalog-item rounded-3xl bg-white border border-oasis-900/10 overflow-hidden card-hover flex flex-col">
-          <div class="relative h-64 overflow-hidden">
-            <img src="assets/images/real/agave_palms_stock.jpg" alt="التين الشوكي الهندية والصباريات والنخيل" class="w-full h-full object-cover" />
-            <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-sahara-500 text-oasis-950 text-xs font-extrabold">تخصص آيت بعمران</span>
+        <article data-cat="hedges" class="catalog-card rounded-2xl bg-white border border-oasis-900/10 overflow-hidden shadow-sm flex flex-col">
+          <div class="relative h-64 overflow-hidden cursor-pointer" onclick="openLightbox('assets/images/real/agave_palms_stock.jpg', 'التين الشوكي الهندية والصباريات')">
+            <img src="assets/images/real/agave_palms_stock.jpg" alt="التين الشوكي والصبار" class="w-full h-full object-cover" />
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-md bg-sahara-500 text-oasis-950 text-[11px] font-extrabold">تخصص آيت بعمران</span>
+            <span class="absolute bottom-3 left-3 w-9 h-9 rounded-full bg-white/90 text-oasis-950 flex items-center justify-center shadow"><i class="fa fa-search-plus"></i></span>
           </div>
           <div class="p-6 flex-1 flex flex-col">
             <h3 class="font-display font-extrabold text-xl text-oasis-950 mb-1.5">التين الشوكي الهندية والصباريات</h3>
-            <p class="text-sm text-oasis-900/70 mb-4 flex-1">شتلات التين الشوكي الهندية (الهندية)، الأجاف، والصباريات الصحراوية المقاومة للجفاف والحرارة.</p>
-            <a href="https://wa.me/212635676716?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B4%D8%AA%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D9%8A%D9%86%20%D8%A7%D9%84%D8%B4%D9%88%D9%83%D9%8A%20%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A%D8%A9" target="_blank" class="w-full text-center py-3 rounded-xl bg-oasis-50 text-oasis-900 font-bold text-sm border border-oasis-900/15 hover:bg-oasis-900 hover:text-white transition">
-              اطلب الثمن عبر واتساب
+            <p class="text-sm text-oasis-900/70 mb-5 flex-1">شتلات الهندية المقاومة، الأجاف، والصباريات الصحراوية عالية التحمل.</p>
+            <a href="https://wa.me/212635676716?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B4%D8%AA%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D9%8A%D9%86%20%D8%A7%D9%84%D8%B4%D9%88%D9%83%D9%8A%20%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A%D8%A9" target="_blank" class="w-full text-center py-3 rounded-lg bg-oasis-900 text-white font-bold text-sm hover:bg-sahara-500 hover:text-oasis-950 transition">
+              <i class="fa fa-whatsapp ml-1.5"></i> اطلب الثمن عبر واتساب
             </a>
           </div>
         </article>
 
-        <!-- Item 5: Washingtonia & Medjool Palms -->
-        <article data-cat="palms" class="catalog-item rounded-3xl bg-white border border-oasis-900/10 overflow-hidden card-hover flex flex-col">
-          <div class="relative h-64 overflow-hidden">
-            <img src="assets/images/plants/washingtonia_palm.jpg" alt="نخيل واشنطونيا ونخيل التمر المجهول" class="w-full h-full object-cover" />
-            <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-oasis-900 text-white text-xs font-bold">مقاسات متعددة</span>
+        <article data-cat="olives" class="catalog-card rounded-2xl bg-white border border-oasis-900/10 overflow-hidden shadow-sm flex flex-col">
+          <div class="relative h-64 overflow-hidden cursor-pointer" onclick="openLightbox('assets/images/real/large_potted_trees.jpg', 'الأشجار المثمرة والظلية الكبيرة')">
+            <img src="assets/images/real/large_potted_trees.jpg" alt="أشجار مثمرة كبيرة" class="w-full h-full object-cover" />
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-md bg-oasis-950/85 text-white text-[11px] font-bold">صورة حقيقية</span>
+            <span class="absolute bottom-3 left-3 w-9 h-9 rounded-full bg-white/90 text-oasis-950 flex items-center justify-center shadow"><i class="fa fa-search-plus"></i></span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-display font-extrabold text-xl text-oasis-950 mb-1.5">أشجار مثمرة وظلية في أصص كبيرة</h3>
+            <p class="text-sm text-oasis-900/70 mb-5 flex-1">أشجار قوية ومهيأة في حاويات كبيرة للغرس المباشر في أي فصل.</p>
+            <a href="https://wa.me/212635676716?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D8%AB%D9%85%D8%A7%D9%86%20%D8%A7%D9%84%D8%A3%D8%B4%D8%AC%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D8%AB%D9%85%D8%B1%D8%A9" target="_blank" class="w-full text-center py-3 rounded-lg bg-oasis-900 text-white font-bold text-sm hover:bg-sahara-500 hover:text-oasis-950 transition">
+              <i class="fa fa-whatsapp ml-1.5"></i> اطلب الثمن عبر واتساب
+            </a>
+          </div>
+        </article>
+
+        <article data-cat="palms" class="catalog-card rounded-2xl bg-white border border-oasis-900/10 overflow-hidden shadow-sm flex flex-col">
+          <div class="relative h-64 overflow-hidden cursor-pointer" onclick="openLightbox('assets/images/plants/washingtonia_palm.jpg', 'نخيل واشنطونيا ونخيل التمر المجهول')">
+            <img src="assets/images/plants/washingtonia_palm.jpg" alt="نخيل واشنطونيا" class="w-full h-full object-cover" />
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-md bg-oasis-950/85 text-white text-[11px] font-bold">مقاسات متعددة</span>
+            <span class="absolute bottom-3 left-3 w-9 h-9 rounded-full bg-white/90 text-oasis-950 flex items-center justify-center shadow"><i class="fa fa-search-plus"></i></span>
           </div>
           <div class="p-6 flex-1 flex flex-col">
             <h3 class="font-display font-extrabold text-xl text-oasis-950 mb-1.5">نخيل واشنطونيا والمجهول الزاكوري</h3>
-            <p class="text-sm text-oasis-900/70 mb-4 flex-1">نخيل زينة ونخيل التمر المجهول الأصيل بأطوال تبدأ من 1.5 متر إلى 6 أمتار مع التوصيل والغرس.</p>
-            <a href="https://wa.me/212635676716?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1%D8%A9%20%D9%84%D9%84%D9%86%D8%AE%D9%8A%D9%84" target="_blank" class="w-full text-center py-3 rounded-xl bg-oasis-50 text-oasis-900 font-bold text-sm border border-oasis-900/15 hover:bg-oasis-900 hover:text-white transition">
-              اطلب الثمن عبر واتساب
+            <p class="text-sm text-oasis-900/70 mb-5 flex-1">نخيل بأطوال من 1.5م إلى 6م مع النقل والتركيب بالرافعة.</p>
+            <a href="https://wa.me/212635676716?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1%D8%A9%20%D9%84%D9%84%D9%86%D8%AE%D9%8A%D9%84" target="_blank" class="w-full text-center py-3 rounded-lg bg-oasis-900 text-white font-bold text-sm hover:bg-sahara-500 hover:text-oasis-950 transition">
+              <i class="fa fa-whatsapp ml-1.5"></i> اطلب الثمن عبر واتساب
             </a>
           </div>
         </article>
 
-        <!-- Item 6: Terreau + Bougainvillea -->
-        <article data-cat="decor" class="catalog-item rounded-3xl bg-white border border-oasis-900/10 overflow-hidden card-hover flex flex-col">
-          <div class="relative h-64 overflow-hidden">
-            <img src="assets/images/real/olive_terreau_stock.jpg" alt="التربة الخصبة وأكياس Terreau" class="w-full h-full object-cover" />
-            <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-oasis-900 text-white text-xs font-bold">متوفر بكميات كبيرة</span>
+        <article data-cat="decor" class="catalog-card rounded-2xl bg-white border border-oasis-900/10 overflow-hidden shadow-sm flex flex-col">
+          <div class="relative h-64 overflow-hidden cursor-pointer" onclick="openLightbox('assets/images/real/olive_terreau_stock.jpg', 'التربة الخصبة وأكياس Terreau')">
+            <img src="assets/images/real/olive_terreau_stock.jpg" alt="التربة الخصبة Terreau" class="w-full h-full object-cover" />
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-md bg-oasis-950/85 text-white text-[11px] font-bold">صورة حقيقية</span>
+            <span class="absolute bottom-3 left-3 w-9 h-9 rounded-full bg-white/90 text-oasis-950 flex items-center justify-center shadow"><i class="fa fa-search-plus"></i></span>
           </div>
           <div class="p-6 flex-1 flex flex-col">
-            <h3 class="font-display font-extrabold text-xl text-oasis-950 mb-1.5">التربة الخصبة (Terreau) ونباتات الزينة</h3>
-            <p class="text-sm text-oasis-900/70 mb-4 flex-1">أكياس التربة الزراعية الغنية، المجنونة المتسلقة (Bougainvillier)، والسيكاس لتزيين الحدائق.</p>
-            <a href="https://wa.me/212635676716?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D8%A9%20%D9%88%D9%86%D8%A8%D8%A7%D8%AA%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B2%D9%8A%D9%86%D8%A9" target="_blank" class="w-full text-center py-3 rounded-xl bg-oasis-50 text-oasis-900 font-bold text-sm border border-oasis-900/15 hover:bg-oasis-900 hover:text-white transition">
-              اطلب الثمن عبر واتساب
+            <h3 class="font-display font-extrabold text-xl text-oasis-950 mb-1.5">التربة الخصبة (Terreau) والزينة</h3>
+            <p class="text-sm text-oasis-900/70 mb-5 flex-1">أكياس التربة الغنية بالكميات الكبرى، المجنونة المتسلقة والسيكاس.</p>
+            <a href="https://wa.me/212635676716?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D8%A9%20%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9%20Terreau" target="_blank" class="w-full text-center py-3 rounded-lg bg-oasis-900 text-white font-bold text-sm hover:bg-sahara-500 hover:text-oasis-950 transition">
+              <i class="fa fa-whatsapp ml-1.5"></i> اطلب الثمن عبر واتساب
             </a>
           </div>
         </article>
@@ -403,174 +445,286 @@
     </div>
   </section>
 
-  <!-- REAL NURSERY PHOTO GALLERY -->
-  <section id="real-nursery" class="py-16 bg-oasis-950 text-white">
+  <!-- 4-STEP PROCESS TIMELINE -->
+  <section id="process" class="py-20 bg-oasis-950 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-extrabold text-sahara-400 uppercase tracking-widest">من الفكرة إلى التنفيذ</span>
+        <h2 class="font-display font-black text-3xl sm:text-4xl mt-2">كيف نجهز ضيعتك أو حديقتك في 4 خطوات؟</h2>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-7 rounded-2xl bg-white/5 border border-white/10">
+          <div class="font-display font-black text-3xl text-sahara-400 mb-3">01</div>
+          <h3 class="font-display font-bold text-lg mb-2">الاتصال والمعاينة</h3>
+          <p class="text-sm text-white/70">تواصل معنا عبر الواتساب أو الهاتف لمعاينة التربة والمساحة ميدانياً.</p>
+        </div>
+        <div class="p-7 rounded-2xl bg-white/5 border border-white/10">
+          <div class="font-display font-black text-3xl text-sahara-400 mb-3">02</div>
+          <h3 class="font-display font-bold text-lg mb-2">اختيار الأغراس</h3>
+          <p class="text-sm text-white/70">زيارة المشتل بحد السوالم أو اختيار الأشجار والنخيل المناسبة لمناخ أرضك.</p>
+        </div>
+        <div class="p-7 rounded-2xl bg-white/5 border border-white/10">
+          <div class="font-display font-black text-3xl text-sahara-400 mb-3">03</div>
+          <h3 class="font-display font-bold text-lg mb-2">التوصيل والغرس</h3>
+          <p class="text-sm text-white/70">نقل الأشجار بعناية، حفر التربة، التسميد بالتربة الخصبة والغرس الاحترافي.</p>
+        </div>
+        <div class="p-7 rounded-2xl bg-white/5 border border-white/10">
+          <div class="font-display font-black text-3xl text-sahara-400 mb-3">04</div>
+          <h3 class="font-display font-bold text-lg mb-2">السقي والمواكبة</h3>
+          <p class="text-sm text-white/70">تركيب نظام التنقيط وتقديم إرشادات العناية لضمان نمو سليم ومستدام.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO & REAL NURSERY SWIPER CAROUSEL -->
+  <section id="portfolio" class="py-20 bg-white border-b border-oasis-900/10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
         <div>
-          <span class="text-sahara-500 font-bold text-sm">جولة مصورة داخل المنبت</span>
-          <h2 class="font-display font-black text-3xl sm:text-4xl mt-1">صور حقيقية من منبت واحة زاكورة — حد السوالم</h2>
+          <div class="text-xs font-extrabold text-sahara-600 mb-2">معرض الأعمال والمشتل</div>
+          <h2 class="font-display font-black text-3xl sm:text-4xl text-oasis-950">صور حقيقية من المنبت ومشاريع التهيئة</h2>
         </div>
-        <a href="tel:+212635676716" dir="ltr" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-sahara-500 text-oasis-950 font-extrabold text-sm hover:bg-white transition">
-          تواصل مع عمر: 06 35 67 67 16
-        </a>
+        <div class="flex items-center gap-2">
+          <button class="pro-swiper-btn port-prev !bg-oasis-900"><i class="fa fa-angle-right"></i></button>
+          <button class="pro-swiper-btn port-next !bg-oasis-900"><i class="fa fa-angle-left"></i></button>
+        </div>
       </div>
 
-      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
-        <div class="rounded-2xl overflow-hidden aspect-[4/5] border border-white/10">
-          <img src="assets/images/real/nursery_entrance.jpg" alt="بوابة منبت واحة زاكورة" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
-        </div>
-        <div class="rounded-2xl overflow-hidden aspect-[4/5] border border-white/10">
-          <img src="assets/images/real/olive_bonsai_rosemary.jpg" alt="أشجار الزيتون وإكليل الجبل" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
-        </div>
-        <div class="rounded-2xl overflow-hidden aspect-[4/5] border border-white/10">
-          <img src="assets/images/real/fruit_trees_containers.jpg" alt="الأشجار المثمرة الجاهزة" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
-        </div>
-        <div class="rounded-2xl overflow-hidden aspect-[4/5] border border-white/10">
-          <img src="assets/images/real/saplings_cypress_stock.jpg" alt="مخزون السرو والأغراس" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+      <div class="swiper" id="portfolioSwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="rounded-2xl overflow-hidden border border-oasis-900/10 bg-cream cursor-pointer" onclick="openLightbox('assets/images/real/nursery_entrance.jpg', 'منبت واحة زاكورة — حد السوالم')">
+              <img src="assets/images/real/nursery_entrance.jpg" alt="منبت واحة زاكورة" class="w-full h-72 object-cover" />
+              <div class="p-4 font-display font-bold text-oasis-950 text-sm">بوابة منبت واحة زاكورة — حد السوالم</div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="rounded-2xl overflow-hidden border border-oasis-900/10 bg-cream cursor-pointer" onclick="openLightbox('assets/images/gallery/villa_bouskoura.jpg', 'تهيئة فيلا ببوسكورة')">
+              <img src="assets/images/gallery/villa_bouskoura.jpg" alt="فيلا بوسكورة" class="w-full h-72 object-cover" />
+              <div class="p-4 font-display font-bold text-oasis-950 text-sm">تهيئة حديقة فيلا — بوسكورة</div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="rounded-2xl overflow-hidden border border-oasis-900/10 bg-cream cursor-pointer" onclick="openLightbox('assets/images/real/fruit_trees_containers.jpg', 'أشجار مثمرة في حاويات')">
+              <img src="assets/images/real/fruit_trees_containers.jpg" alt="أشجار مثمرة" class="w-full h-72 object-cover" />
+              <div class="p-4 font-display font-bold text-oasis-950 text-sm">مخزون الأشجار المثمرة الجاهزة للغرس</div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="rounded-2xl overflow-hidden border border-oasis-900/10 bg-cream cursor-pointer" onclick="openLightbox('assets/images/gallery/villa_dar_bouazza.jpg', 'تهيئة مسبح بدار بوعزة')">
+              <img src="assets/images/gallery/villa_dar_bouazza.jpg" alt="دار بوعزة" class="w-full h-72 object-cover" />
+              <div class="p-4 font-display font-bold text-oasis-950 text-sm">محيط مسبح وزيتون معمر — دار بوعزة</div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="rounded-2xl overflow-hidden border border-oasis-900/10 bg-cream cursor-pointer" onclick="openLightbox('assets/images/real/saplings_cypress_stock.jpg', 'صفوف شتلات السرو')">
+              <img src="assets/images/real/saplings_cypress_stock.jpg" alt="شتلات السرو" class="w-full h-72 object-cover" />
+              <div class="p-4 font-display font-bold text-oasis-950 text-sm">آلاف شتلات السرو لتسييج الضيعات</div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- PROJECTS SHOWCASE -->
-  <section id="projects" class="py-16 bg-white border-b border-oasis-900/10">
+  <!-- QUOTE & LOCATION SPLIT -->
+  <section id="quote" class="py-20">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-2xl mx-auto mb-12">
-        <span class="text-sahara-600 font-bold text-sm">نماذج من أعمال التهيئة</span>
-        <h2 class="font-display font-black text-3xl sm:text-4xl text-oasis-950 mt-1">فيلات وضيعات مهيأة بأعلى المعايير</h2>
-      </div>
+      <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+        <!-- Info & Map Card -->
+        <div class="lg:col-span-5 rounded-3xl bg-oasis-950 text-white p-8 sm:p-10 flex flex-col justify-between">
+          <div class="space-y-5">
+            <span class="text-xs font-extrabold text-sahara-400 uppercase tracking-widest">تواصل مباشر مع عمر</span>
+            <h2 class="font-display font-black text-3xl">زرنا في المشتل بحد السوالم</h2>
+            <p class="text-sm text-white/75 leading-relaxed">نستقبلكم طيلة أيام الأسبوع لمعاينة الأغراس واختيار النخيل والأشجار بأنفسكم.</p>
+            <div class="space-y-3 pt-2 text-sm">
+              <div class="flex items-center gap-3"><i class="fa fa-phone text-sahara-400 w-5"></i><a href="tel:+212635676716" dir="ltr" class="font-extrabold text-lg hover:text-sahara-400">06 35 67 67 16</a></div>
+              <div class="flex items-center gap-3"><i class="fa fa-map-marker text-sahara-400 w-5"></i><span>طريق أزمور، حد السوالم — إقليم برشيد</span></div>
+              <div class="flex items-center gap-3"><i class="fa fa-compass text-sahara-400 w-5"></i><span>الأصل والخبرة: آيت بعمران — زاكورة</span></div>
+            </div>
+          </div>
+          <a href="https://maps.google.com/?q=Had+Soualem+Morocco" target="_blank" rel="noopener" class="mt-8 inline-flex items-center justify-center gap-2 py-3.5 px-5 rounded-xl bg-white/10 border border-white/20 text-white font-bold text-sm hover:bg-sahara-500 hover:text-oasis-950 transition">
+            <i class="fa fa-map-o"></i> فتح الموقع على خرائط Google
+          </a>
+        </div>
 
-      <div class="grid md:grid-cols-3 gap-6">
-        <div class="rounded-3xl overflow-hidden border border-oasis-900/10 bg-cream card-hover">
-          <img src="assets/images/gallery/villa_bouskoura.jpg" alt="تهيئة فيلا ببوسكورة" class="w-full h-56 object-cover" />
-          <div class="p-6">
-            <span class="text-xs font-bold text-sahara-600">بوسكورة</span>
-            <h3 class="font-display font-bold text-xl text-oasis-950 mt-1">حديقة فيلا عصرية ونخيل واشنطونيا</h3>
-          </div>
-        </div>
-        <div class="rounded-3xl overflow-hidden border border-oasis-900/10 bg-cream card-hover">
-          <img src="assets/images/gallery/villa_dar_bouazza.jpg" alt="تهيئة فيلا بدار بوعزة" class="w-full h-56 object-cover" />
-          <div class="p-6">
-            <span class="text-xs font-bold text-sahara-600">دار بوعزة وطماريس</span>
-            <h3 class="font-display font-bold text-xl text-oasis-950 mt-1">محيط مسبح، عشب طبيعي وزيتون معمر</h3>
-          </div>
-        </div>
-        <div class="rounded-3xl overflow-hidden border border-oasis-900/10 bg-cream card-hover">
-          <img src="assets/images/gallery/villa_had_soualem.jpg" alt="تهيئة ضيعة بحد السوالم" class="w-full h-56 object-cover" />
-          <div class="p-6">
-            <span class="text-xs font-bold text-sahara-600">حد السوالم</span>
-            <h3 class="font-display font-bold text-xl text-oasis-950 mt-1">تشييد ضيعة خضراء مع شبكة سقي بالتنقيط</h3>
-          </div>
+        <!-- Quote Form -->
+        <div class="lg:col-span-7 rounded-3xl bg-white border border-oasis-900/10 p-8 sm:p-10 shadow-xl">
+          <h3 class="font-display font-black text-2xl sm:text-3xl text-oasis-950 mb-2">اطلب تسعيرة مشروعك أو شتلاتك</h3>
+          <p class="text-sm text-oasis-900/65 mb-6">يتم تسجيل طلبك تلقائياً وتوجيهك مباشرة لواتساب عمر للرد الفوري.</p>
+          <form id="quote-form" class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold text-oasis-900/80 mb-1.5">الاسم الكامل</label>
+              <input type="text" id="q-name" required placeholder="مثال: كريم العلمي" class="w-full px-4 py-3.5 rounded-xl bg-cream border border-oasis-900/15 text-sm focus:outline-none focus:border-oasis-700" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-oasis-900/80 mb-1.5">رقم الهاتف / الواتساب</label>
+              <input type="tel" id="q-phone" dir="ltr" required placeholder="06 XX XX XX XX" class="w-full px-4 py-3.5 rounded-xl bg-cream border border-oasis-900/15 text-sm text-right focus:outline-none focus:border-oasis-700" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-oasis-900/80 mb-1.5">المدينة / المنطقة</label>
+              <select id="q-city" class="w-full px-4 py-3.5 rounded-xl bg-cream border border-oasis-900/15 text-sm focus:outline-none focus:border-oasis-700">
+                <option value="حد السوالم">حد السوالم</option>
+                <option value="بوسكورة">بوسكورة</option>
+                <option value="دار بوعزة / طماريس">دار بوعزة / طماريس</option>
+                <option value="الدار البيضاء">الدار البيضاء</option>
+                <option value="برشيد / سطات">برشيد / سطات</option>
+                <option value="الجديدة / أزمور">الجديدة / أزمور</option>
+                <option value="مدينة أخرى">مدينة أخرى</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-oasis-900/80 mb-1.5">نوع الخدمة المطلوبة</label>
+              <select id="q-service" class="w-full px-4 py-3.5 rounded-xl bg-cream border border-oasis-900/15 text-sm focus:outline-none focus:border-oasis-700">
+                <option value="تشييد وتهيئة ضيعة أو حديقة فيلا">تشييد وتهيئة ضيعة أو حديقة فيلا</option>
+                <option value="توريد وغرس التين الشوكي الهندية">توريد وغرس التين الشوكي الهندية</option>
+                <option value="نخيل واشنطونيا / المجهول">نخيل واشنطونيا / المجهول</option>
+                <option value="أشجار الزيتون المعمرة">أشجار الزيتون المعمرة</option>
+                <option value="شتلات السرو لتسييج الضيعة">شتلات السرو لتسييج الضيعة</option>
+                <option value="أشجار مثمرة وتربة زراعية">أشجار مثمرة وتربة زراعية</option>
+              </select>
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-bold text-oasis-900/80 mb-1.5">المساحة أو الكمية التقريبية</label>
+              <input type="text" id="q-size" placeholder="مثال: 500 متر مربع أو 40 شجرة" class="w-full px-4 py-3.5 rounded-xl bg-cream border border-oasis-900/15 text-sm focus:outline-none focus:border-oasis-700" />
+            </div>
+            <div class="sm:col-span-2 pt-2">
+              <button type="submit" class="w-full py-4 rounded-xl bg-oasis-900 text-white font-display font-extrabold text-base hover:bg-sahara-500 hover:text-oasis-950 transition shadow-lg">
+                <i class="fa fa-whatsapp ml-2"></i> إرسال الطلب عبر واتساب عمر (06 35 67 67 16)
+              </button>
+            </div>
+          </form>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- INTERACTIVE EXPRESS QUOTE BUILDER -->
-  <section id="quote" class="py-16">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="rounded-[32px] bg-oasis-900 text-white p-7 sm:p-12 shadow-2xl border border-sahara-500/30">
-        <div class="text-center max-w-xl mx-auto mb-8">
-          <span class="inline-block px-3 py-1 rounded-full bg-sahara-500 text-oasis-950 text-xs font-extrabold mb-3">رد سريع عبر واتساب</span>
-          <h2 class="font-display font-black text-3xl sm:text-4xl">احسب أو اطلب تسعيرة مشروعك في 30 ثانية</h2>
-          <p class="text-white/75 text-sm sm:text-base mt-2">اختر نوع الخدمة والمدينة وسيصلك الرد مباشرة من عمر على الرقم <span dir="ltr" class="font-bold text-sahara-500">06 35 67 67 16</span></p>
+  <!-- 4-COLUMN ARCHITECTURAL FOOTER -->
+  <footer class="bg-oasis-950 text-white/75 pt-16 pb-10 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+      <div class="space-y-4">
+        <div class="flex items-center gap-3">
+          <img src="assets/images/logo/logo_opt.png" alt="منبت واحة زاكورة" class="w-11 h-11 rounded-xl bg-white p-1" />
+          <div class="font-display font-extrabold text-white text-lg">منبت واحة زاكورة</div>
         </div>
-
-        <form id="quote-form" class="grid sm:grid-cols-2 gap-4">
-          <div>
-            <label class="block text-xs font-bold text-white/80 mb-1.5">الاسم الكامل</label>
-            <input type="text" id="q-name" required placeholder="مثال: كريم العلمي" class="w-full px-4 py-3.5 rounded-xl bg-white/10 border border-white/20 text-white placeholder-white/40 focus:outline-none focus:border-sahara-500" />
-          </div>
-          <div>
-            <label class="block text-xs font-bold text-white/80 mb-1.5">رقم الهاتف / الواتساب</label>
-            <input type="tel" id="q-phone" dir="ltr" required placeholder="06 XX XX XX XX" class="w-full px-4 py-3.5 rounded-xl bg-white/10 border border-white/20 text-white placeholder-white/40 focus:outline-none focus:border-sahara-500 text-right" />
-          </div>
-          <div>
-            <label class="block text-xs font-bold text-white/80 mb-1.5">المدينة / المنطقة</label>
-            <select id="q-city" class="w-full px-4 py-3.5 rounded-xl bg-oasis-950 border border-white/20 text-white focus:outline-none focus:border-sahara-500">
-              <option value="حد السوالم">حد السوالم</option>
-              <option value="بوسكورة">بوسكورة</option>
-              <option value="دار بوعزة / طماريس">دار بوعزة / طماريس</option>
-              <option value="الدار البيضاء">الدار البيضاء</option>
-              <option value="برشيد / سطات">برشيد / سطات</option>
-              <option value="الجديدة / أزمور">الجديدة / أزمور</option>
-              <option value="مدينة أخرى">مدينة أخرى</option>
-            </select>
-          </div>
-          <div>
-            <label class="block text-xs font-bold text-white/80 mb-1.5">نوع الخدمة المطلوبة</label>
-            <select id="q-service" class="w-full px-4 py-3.5 rounded-xl bg-oasis-950 border border-white/20 text-white focus:outline-none focus:border-sahara-500">
-              <option value="تشييد وتهيئة ضيعة أو حديقة فيلا">تشييد وتهيئة ضيعة أو حديقة فيلا</option>
-              <option value="توريد وغرس التين الشوكي الهندية">توريد وغرس التين الشوكي الهندية</option>
-              <option value="نخيل واشنطونيا / المجهول">نخيل واشنطونيا / المجهول</option>
-              <option value="أشجار الزيتون المعمرة">أشجار الزيتون المعمرة</option>
-              <option value="شتلات السرو لتسييج الضيعة">شتلات السرو لتسييج الضيعة</option>
-              <option value="أشجار مثمرة وتربة زراعية">أشجار مثمرة وتربة زراعية</option>
-            </select>
-          </div>
-          <div class="sm:col-span-2">
-            <label class="block text-xs font-bold text-white/80 mb-1.5">المساحة أو الكمية التقريبية</label>
-            <input type="text" id="q-size" placeholder="مثال: 500 متر مربع أو 30 شجرة" class="w-full px-4 py-3.5 rounded-xl bg-white/10 border border-white/20 text-white placeholder-white/40 focus:outline-none focus:border-sahara-500" />
-          </div>
-          <div class="sm:col-span-2 pt-2">
-            <button type="submit" class="shimmer-btn w-full py-4 rounded-2xl bg-sahara-500 text-oasis-950 font-display font-black text-lg hover:bg-white transition shadow-xl">
-              إرسال الطلب عبر واتساب عمر (06 35 67 67 16)
-            </button>
-          </div>
-        </form>
+        <p class="text-xs leading-relaxed text-white/60">تشييد وتهيئة الضيعات الخضراء، زراعة التين الشوكي الهندية، وتوريد النخيل وأشجار الزيتون المعمرة بحد السوالم.</p>
+      </div>
+      <div>
+        <div class="font-display font-bold text-white mb-4">روابط سريعة</div>
+        <ul class="space-y-2 text-xs">
+          <li><a href="#heritage" class="hover:text-sahara-400">عن المنبت</a></li>
+          <li><a href="#services" class="hover:text-sahara-400">الخدمات</a></li>
+          <li><a href="#catalog" class="hover:text-sahara-400">تشكيلة الأغراس</a></li>
+          <li><a href="#quote" class="hover:text-sahara-400">طلب تسعيرة</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="font-display font-bold text-white mb-4">مناطق التغطية</div>
+        <ul class="space-y-2 text-xs text-white/65">
+          <li>حد السوالم والدار البيضاء</li>
+          <li>بوسكورة ودار بوعزة وطماريس</li>
+          <li>برشيد وسطات والجديدة</li>
+        </ul>
+      </div>
+      <div>
+        <div class="font-display font-bold text-white mb-4">التواصل المباشر</div>
+        <div class="space-y-2 text-xs">
+          <div><a href="tel:+212635676716" dir="ltr" class="font-extrabold text-sahara-400 text-base">06 35 67 67 16</a></div>
+          <div><a href="fr.html" class="hover:text-white">Version Française (FR)</a></div>
+          <div><a href="admin.html" class="text-white/40 hover:text-sahara-400">بوابة الإدارة (CRM)</a></div>
+        </div>
       </div>
     </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="bg-oasis-950 text-white/80 py-10 border-t border-white/10">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
-      <div class="flex items-center gap-3">
-        <img src="assets/images/logo/logo_opt.png" alt="منبت واحة زاكورة" class="w-11 h-11 rounded-xl bg-white p-1" />
-        <div>
-          <div class="font-display font-bold text-white">منبت واحة زاكورة للغرس</div>
-          <div class="text-xs text-white/60">آيت بعمران الصحراء المغربية • حد السوالم</div>
-        </div>
-      </div>
-      <div class="text-sm text-center md:text-left">
-        <span>الهاتف والواتساب: </span>
-        <a href="tel:+212635676716" dir="ltr" class="font-extrabold text-sahara-500 hover:underline">06 35 67 67 16</a>
-      </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 text-center text-xs text-white/45">
+      © 2026 منبت واحة زاكورة للغرس — حد السوالم. جميع الحقوق محفوظة.
     </div>
   </footer>
 
-  <!-- STICKY MOBILE CALL & WHATSAPP BAR -->
-  <div class="fixed bottom-0 inset-x-0 z-50 md:hidden bg-white/95 backdrop-blur-md border-t border-oasis-900/15 p-3 grid grid-cols-2 gap-2.5 shadow-2xl">
-    <a href="tel:+212635676716" dir="ltr" class="flex items-center justify-center gap-2 py-3 rounded-xl bg-sahara-100 text-oasis-950 font-extrabold text-sm border border-sahara-500/40">
-      📞 06 35 67 67 16
-    </a>
-    <a href="https://wa.me/212635676716?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1%D8%A9" target="_blank" class="flex items-center justify-center gap-2 py-3 rounded-xl bg-oasis-900 text-white font-bold text-sm">
-      💬 واتساب الآن
-    </a>
+  <!-- LIGHTBOX MODAL -->
+  <div id="pro-lightbox" class="fixed inset-0 z-50 bg-black/90 backdrop-blur-md flex items-center justify-center p-4" onclick="closeLightbox()">
+    <button class="absolute top-5 left-5 w-11 h-11 rounded-full bg-white/15 text-white text-xl flex items-center justify-center hover:bg-sahara-500 hover:text-oasis-950" aria-label="إغلاق">&times;</button>
+    <div class="max-w-4xl w-full text-center" onclick="event.stopPropagation()">
+      <img id="lb-img" src="" alt="" class="max-h-[82vh] mx-auto rounded-xl shadow-2xl" />
+      <div id="lb-cap" class="text-white/90 font-display font-bold text-sm mt-3"></div>
+    </div>
   </div>
 
+  <!-- STICKY MOBILE BAR -->
+  <div class="fixed bottom-0 inset-x-0 z-40 md:hidden bg-oasis-950/95 backdrop-blur-md border-t border-white/15 p-3 grid grid-cols-2 gap-2.5">
+    <a href="tel:+212635676716" dir="ltr" class="flex items-center justify-center gap-2 py-3 rounded-lg bg-white text-oasis-950 font-extrabold text-sm"><i class="fa fa-phone"></i> 06 35 67 67 16</a>
+    <a href="https://wa.me/212635676716?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B9%D9%85%D8%B1" target="_blank" class="flex items-center justify-center gap-2 py-3 rounded-lg bg-sahara-500 text-oasis-950 font-extrabold text-sm"><i class="fa fa-whatsapp"></i> واتساب</a>
+  </div>
+
+  <script src="assets/js/swiper-bundle.min.js"></script>
+  <script src="assets/js/gsap.min.js"></script>
+  <script src="assets/js/scrolltigger.js"></script>
   <script src="assets/js/wahat-backend.js"></script>
   <script>
-    // Catalog filtering
-    const filterBtns = document.querySelectorAll('#catalog-filters .filter-btn');
-    const items = document.querySelectorAll('#catalog-grid .catalog-item');
+    // Hero Cinema Swiper
+    new Swiper('#heroSwiper', {
+      loop: true,
+      effect: 'fade',
+      speed: 900,
+      autoplay: { delay: 5500, disableOnInteraction: false },
+      navigation: { nextEl: '.hero-next', prevEl: '.hero-prev' },
+      pagination: { el: '.swiper-pagination', clickable: true }
+    });
+
+    // Portfolio Swiper
+    new Swiper('#portfolioSwiper', {
+      slidesPerView: 1.15,
+      spaceBetween: 20,
+      loop: true,
+      navigation: { nextEl: '.port-next', prevEl: '.port-prev' },
+      breakpoints: {
+        640: { slidesPerView: 2.1 },
+        1024: { slidesPerView: 3.1 }
+      }
+    });
+
+    // GSAP Scroll Reveals
+    if (window.gsap && window.ScrollTrigger) {
+      gsap.registerPlugin(ScrollTrigger);
+      gsap.utils.toArray('.gsap-reveal').forEach(el => {
+        gsap.from(el, {
+          y: 28,
+          opacity: 0,
+          duration: 0.75,
+          ease: 'power2.out',
+          scrollTrigger: { trigger: el, start: 'top 88%', once: true }
+        });
+      });
+    }
+
+    // Sticky Nav state
+    window.addEventListener('scroll', () => {
+      document.getElementById('main-nav').classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    // Catalog filter
+    const filterBtns = document.querySelectorAll('#catalog-filters .filter-tab');
+    const cards = document.querySelectorAll('#catalog-grid .catalog-card');
     filterBtns.forEach(btn => {
       btn.addEventListener('click', () => {
         filterBtns.forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
-        const filter = btn.dataset.filter;
-        items.forEach(item => {
-          if (filter === 'all' || item.dataset.cat === filter) {
-            item.classList.remove('hidden');
-          } else {
-            item.classList.add('hidden');
-          }
-        });
+        const f = btn.dataset.filter;
+        cards.forEach(c => c.classList.toggle('hidden', !(f === 'all' || c.dataset.cat === f)));
       });
     });
 
-    // Express WhatsApp Quote Builder + Google Sheets / Supabase Lead Save
+    // Lightbox
+    function openLightbox(src, cap) {
+      document.getElementById('lb-img').src = src;
+      document.getElementById('lb-cap').textContent = cap;
+      document.getElementById('pro-lightbox').classList.add('open');
+    }
+    function closeLightbox() {
+      document.getElementById('pro-lightbox').classList.remove('open');
+    }
+
+    // Quote Form -> Backend + WhatsApp
     document.getElementById('quote-form').addEventListener('submit', async function(e) {
       e.preventDefault();
       const name = document.getElementById('q-name').value.trim();
@@ -581,7 +735,7 @@
       if (window.WahatBackend) {
         await WahatBackend.submitLead({ name, phone, city, service, size, lang: 'ar' });
       }
-      const msg = `السلام عليكم أخي عمر،\nالاسم: ${name}\nالهاتف: ${phone}\nالمدينة: ${city}\nالخدمة المطلوبة: ${service}\nالمساحة / الكمية: ${size}\nشكراً لك.`;
+      const msg = `السلام عليكم أخي عمر،\nالاسم: ${name}\nالهاتف: ${phone}\nالمدينة: ${city}\nالخدمة: ${service}\nالمساحة / الكمية: ${size}`;
       window.open(`https://wa.me/212635676716?text=${encodeURIComponent(msg)}`, '_blank');
     });
   </script>
