@@ -39,16 +39,16 @@
 <body class="font-sans pb-20 md:pb-0">
 
   <!-- TOP UTILITY BAR -->
-  <div class="bg-oasis-950 text-white/80 text-xs py-2.5 border-b border-white/10">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-2">
-      <div class="flex items-center gap-5">
-        <span class="inline-flex items-center gap-2"><i class="fa fa-map-marker text-sahara-500"></i> طريق أزمور، حد السوالم — الدار البيضاء الكبرى</span>
+  <div class="bg-oasis-950 text-white/80 text-xs py-2 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-5 truncate">
+        <span class="inline-flex items-center gap-1.5 truncate"><i class="fa fa-map-marker text-sahara-500"></i> <span class="hidden sm:inline">طريق أزمور،</span> حد السوالم</span>
         <span class="hidden md:inline-flex items-center gap-2"><i class="fa fa-clock-o text-sahara-500"></i> مفتوح طيلة الأسبوع: 08:00 - 19:00</span>
       </div>
-      <div class="flex items-center gap-4">
-        <a href="tel:+212635676716" dir="ltr" class="hover:text-sahara-400 transition font-bold"><i class="fa fa-phone text-sahara-500 mr-1.5"></i>06 35 67 67 16</a>
+      <div class="flex items-center gap-3 shrink-0">
+        <a href="tel:+212635676716" dir="ltr" class="hover:text-sahara-400 transition font-bold"><i class="fa fa-phone text-sahara-500 mr-1"></i>06 35 67 67 16</a>
         <span class="text-white/25">|</span>
-        <a href="fr.html" class="font-bold text-sahara-400 hover:text-white transition">Version Française</a>
+        <a href="fr.html" class="font-bold text-sahara-400 hover:text-white transition">FR</a>
       </div>
     </div>
   </div>
@@ -73,13 +73,24 @@
         <a href="#quote" class="hover:text-sahara-400 transition">تسعيرة سريعة</a>
       </nav>
 
-      <div class="flex items-center gap-2.5">
-        <a href="fr.html" class="lg:hidden px-3 py-2 rounded-lg border border-white/20 text-xs font-bold hover:bg-white/10">FR</a>
-        <a href="https://wa.me/212635676716?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A3%D8%AE%D9%8A%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%BA%D8%B1%D8%B3" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-sahara-500 text-oasis-950 font-display font-extrabold text-sm hover:bg-sahara-400 transition shadow-lg">
+      <div class="flex items-center gap-2">
+        <a href="https://wa.me/212635676716?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A3%D8%AE%D9%8A%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%BA%D8%B1%D8%B3" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-3.5 sm:px-5 py-2.5 rounded-lg bg-sahara-500 text-oasis-950 font-display font-extrabold text-xs sm:text-sm hover:bg-sahara-400 transition shadow-lg">
           <i class="fa fa-whatsapp text-base"></i>
           <span>واتساب عمر</span>
         </a>
+        <button id="mobile-menu-btn" class="lg:hidden w-11 h-11 rounded-lg border border-white/20 flex items-center justify-center text-white text-lg hover:bg-white/10" aria-label="القائمة">
+          <i class="fa fa-bars"></i>
+        </button>
       </div>
+    </div>
+    <!-- Mobile Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-oasis-950 border-t border-white/10 px-4 py-4 space-y-2 text-sm font-bold">
+      <a href="#heritage" onclick="closeMobileMenu()" class="block py-2.5 px-3 rounded-lg hover:bg-white/10">عن المنبت</a>
+      <a href="#services" onclick="closeMobileMenu()" class="block py-2.5 px-3 rounded-lg hover:bg-white/10">خدماتنا</a>
+      <a href="#catalog" onclick="closeMobileMenu()" class="block py-2.5 px-3 rounded-lg hover:bg-white/10">تشكيلة الأغراس</a>
+      <a href="#process" onclick="closeMobileMenu()" class="block py-2.5 px-3 rounded-lg hover:bg-white/10">منهجية العمل</a>
+      <a href="#portfolio" onclick="closeMobileMenu()" class="block py-2.5 px-3 rounded-lg hover:bg-white/10">أعمالنا وصور حقيقية</a>
+      <a href="#quote" onclick="closeMobileMenu()" class="block py-2.5 px-3 rounded-lg bg-sahara-500 text-oasis-950 text-center">اطلب تسعيرة سريعة</a>
     </div>
   </header>
 
@@ -722,6 +733,16 @@
     }
     function closeLightbox() {
       document.getElementById('pro-lightbox').classList.remove('open');
+    }
+
+    // Mobile Menu
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (mobileBtn && mobileMenu) {
+      mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    }
+    function closeMobileMenu() {
+      if (mobileMenu) mobileMenu.classList.add('hidden');
     }
 
     // Quote Form -> Backend + WhatsApp

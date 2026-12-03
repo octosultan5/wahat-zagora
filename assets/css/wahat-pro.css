@@ -48,6 +48,21 @@ body {
   min-height: 620px;
   max-height: 880px;
 }
+@media (max-width: 640px) {
+  .hero-swiper {
+    height: auto;
+    min-height: 540px;
+    max-height: none;
+  }
+  .hero-swiper .swiper-slide {
+    padding-top: 3.5rem;
+    padding-bottom: 5.5rem;
+  }
+  .pro-swiper-btn {
+    width: 40px;
+    height: 40px;
+  }
+}
 .hero-slide-bg {
   position: absolute;
   inset: 0;
