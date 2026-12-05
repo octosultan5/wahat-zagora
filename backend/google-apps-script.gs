@@ -7,6 +7,9 @@
 // =========================================================================
 
 const SHEET_NAME = 'Leads';
+// Optional: Paste CallMeBot API Key here to send instant WhatsApp notifications to Omar (0635676716)
+const OMAR_WHATSAPP_PHONE = '212635676716';
+const CALLMEBOT_API_KEY = '';
 
 function getOrCreateSheet() {
   const ss = SpreadsheetApp.getActiveSpreadsheet();
@@ -68,6 +71,24 @@ function doPost(e) {
     data.estimate_mad || 0,
     data.notes || ''
   ]);
+
+  // Instant WhatsApp notification to Omar via CallMeBot (100% free)
+  if (CALLMEBOT_API_KEY) {
+    try {
+      var waMsg = '🌿 Nouveau Lead Oasis Zagora!\n'
+        + '👤 Nom: ' + (data.name || '') + '\n'
+        + '📞 Tél: ' + (data.phone || '') + '\n'
+        + '📍 Ville: ' + (data.city || '') + '\n'
+        + '🌱 Demande: ' + (data.service || '') + '\n'
+        + '📝 Détails: ' + (data.size || '');
+      var waUrl = 'https://api.callmebot.com/whatsapp.php?phone=' + OMAR_WHATSAPP_PHONE
+        + '&text=' + encodeURIComponent(waMsg)
+        + '&apikey=' + encodeURIComponent(CALLMEBOT_API_KEY);
+      UrlFetchApp.fetch(waUrl, { muteHttpExceptions: true });
+    } catch (err) {
+      Logger.log('WhatsApp notify error: ' + err);
+    }
+  }
 
   // Optional: Instant email alert to the owner when a new lead arrives
   // Uncomment and put Omar's Gmail below if desired:
