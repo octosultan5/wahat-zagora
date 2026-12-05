@@ -572,27 +572,27 @@
     </div>
   </section>
 
-  <!-- EXPRESS QUOTE FORM -->
+  <!-- EXPRESS QUOTE & OPEN REQUEST CHECKOUT -->
   <section id="quote" class="py-16 bg-marble border-t border-black/5">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="rounded-3xl bg-white border border-black/10 p-7 sm:p-10 shadow-xl">
         <div class="text-center mb-8">
-          <span class="inline-block px-3 py-1 rounded-full bg-brand-50 text-brand-700 text-xs font-extrabold mb-2">رد فوري عبر واتساب</span>
-          <h2 class="font-display font-black text-2xl sm:text-3xl text-[#090D0A]">اطلب تسعيرة مشروعك أو شتلاتك</h2>
-          <p class="text-xs sm:text-sm text-[#526157] mt-1">يسجل طلبك تلقائياً ويتم توجيهك لواتساب عمر: <strong dir="ltr" class="text-brand-700">06 35 67 67 16</strong></p>
+          <span class="inline-block px-3 py-1 rounded-full bg-brand-50 text-brand-700 text-xs font-extrabold mb-2">طلب مفتوح أو استفسار • معاودة الاتصال</span>
+          <h2 class="font-display font-black text-2xl sm:text-3xl text-[#090D0A]">اترك اسمك، مدينتك ورقم هاتفك وسيتصل بك عمر</h2>
+          <p class="text-xs sm:text-sm text-[#526157] mt-1">سواء كان لديك سؤال، طلب خاص، أو تسعيرة مشروع — أرسل طلبك وسنتواصل معك في أقرب وقت</p>
         </div>
 
         <form id="quote-form" class="grid sm:grid-cols-2 gap-4">
           <div>
-            <label class="block text-xs font-bold text-[#111914]/80 mb-1.5">الاسم الكامل</label>
+            <label class="block text-xs font-bold text-[#111914]/80 mb-1.5">الاسم الكامل *</label>
             <input type="text" id="q-name" required placeholder="مثال: كريم العلمي" class="w-full px-4 py-3 rounded-xl bg-marble border border-black/15 text-base sm:text-sm focus:outline-none focus:border-brand-600" />
           </div>
           <div>
-            <label class="block text-xs font-bold text-[#111914]/80 mb-1.5">رقم الهاتف / الواتساب</label>
+            <label class="block text-xs font-bold text-[#111914]/80 mb-1.5">رقم الهاتف *</label>
             <input type="tel" id="q-phone" dir="ltr" required placeholder="06 XX XX XX XX" class="w-full px-4 py-3 rounded-xl bg-marble border border-black/15 text-base sm:text-sm text-right focus:outline-none focus:border-brand-600" />
           </div>
           <div>
-            <label class="block text-xs font-bold text-[#111914]/80 mb-1.5">المدينة / المنطقة</label>
+            <label class="block text-xs font-bold text-[#111914]/80 mb-1.5">المدينة / المنطقة *</label>
             <select id="q-city" class="w-full px-4 py-3 rounded-xl bg-marble border border-black/15 text-base sm:text-sm focus:outline-none focus:border-brand-600">
               <option value="حد السوالم">حد السوالم</option>
               <option value="بوسكورة">بوسكورة</option>
@@ -604,8 +604,9 @@
             </select>
           </div>
           <div>
-            <label class="block text-xs font-bold text-[#111914]/80 mb-1.5">نوع الخدمة المطلوبة</label>
+            <label class="block text-xs font-bold text-[#111914]/80 mb-1.5">نوع الطلب (اختياري)</label>
             <select id="q-service" class="w-full px-4 py-3 rounded-xl bg-marble border border-black/15 text-base sm:text-sm focus:outline-none focus:border-brand-600">
+              <option value="استفسار أو سؤال عام">استفسار أو سؤال عام</option>
               <option value="تشييد وتهيئة ضيعة أو حديقة فيلا">تشييد وتهيئة ضيعة أو حديقة فيلا</option>
               <option value="توريد وغرس التين الشوكي الهندية">توريد وغرس التين الشوكي الهندية</option>
               <option value="نخيل واشنطونيا / المجهول">نخيل واشنطونيا / المجهول</option>
@@ -615,15 +616,26 @@
             </select>
           </div>
           <div class="sm:col-span-2">
-            <label class="block text-xs font-bold text-[#111914]/80 mb-1.5">المساحة أو الكمية التقريبية</label>
-            <input type="text" id="q-size" placeholder="مثال: 500 متر مربع أو 40 شجرة" class="w-full px-4 py-3 rounded-xl bg-marble border border-black/15 text-base sm:text-sm focus:outline-none focus:border-brand-600" />
+            <label class="block text-xs font-bold text-[#111914]/80 mb-1.5">سؤالك أو تفاصيل طلبك (اختياري)</label>
+            <textarea id="q-size" rows="2" placeholder="اكتب سؤالك هنا أو المساحة / عدد الأشجار المطلوبة..." class="w-full px-4 py-3 rounded-xl bg-marble border border-black/15 text-base sm:text-sm focus:outline-none focus:border-brand-600"></textarea>
           </div>
-          <div class="sm:col-span-2 pt-2">
-            <button type="submit" class="w-full py-4 rounded-xl bg-brand-600 text-white font-display font-extrabold text-base hover:bg-brand-700 transition shadow-lg">
-              <i class="fa fa-whatsapp ml-2"></i> إرسال الطلب عبر واتساب عمر (06 35 67 67 16)
+          <div class="sm:col-span-2 pt-2 grid sm:grid-cols-2 gap-3">
+            <button type="submit" id="submit-callback-btn" class="w-full py-4 rounded-xl bg-brand-600 text-white font-display font-extrabold text-base hover:bg-brand-700 transition shadow-lg">
+              <i class="fa fa-check-circle ml-2"></i> إرسال الطلب (سيتصل بك عمر)
+            </button>
+            <button type="button" id="submit-wa-btn" class="w-full py-4 rounded-xl bg-brand-50 text-brand-700 border border-brand-600/30 font-display font-extrabold text-base hover:bg-brand-100 transition">
+              <i class="fa fa-whatsapp ml-2"></i> إرسال عبر واتساب مباشرة
             </button>
           </div>
         </form>
+
+        <!-- Success Confirmation Box -->
+        <div id="quote-success" class="hidden mt-6 rounded-2xl bg-brand-50 border border-brand-600/30 p-6 text-center space-y-2">
+          <div class="w-12 h-12 rounded-full bg-brand-600 text-white flex items-center justify-center mx-auto text-xl"><i class="fa fa-check"></i></div>
+          <h3 class="font-display font-black text-xl text-brand-900">تم تسجيل طلبك بنجاح!</h3>
+          <p class="text-sm text-[#526157]">شكراً لك <strong id="conf-name"></strong>، سيتواصل معك عمر قريباً على الرقم <strong dir="ltr" id="conf-phone"></strong>.</p>
+          <button type="button" onclick="resetQuoteForm()" class="mt-2 px-4 py-2 rounded-lg bg-white border border-black/15 text-xs font-bold hover:bg-brand-600 hover:text-white transition">إرسال طلب آخر</button>
+        </div>
       </div>
     </div>
   </section>
@@ -706,18 +718,39 @@
     function closeLightbox() {
       document.getElementById('pro-lightbox').classList.remove('open');
     }
-    document.getElementById('quote-form').addEventListener('submit', async function(e) {
-      e.preventDefault();
+    async function saveRequest(openWhatsapp) {
+      const form = document.getElementById('quote-form');
+      if (!form.reportValidity()) return;
       const name = document.getElementById('q-name').value.trim();
       const phone = document.getElementById('q-phone').value.trim();
       const city = document.getElementById('q-city').value;
       const service = document.getElementById('q-service').value;
-      const size = document.getElementById('q-size').value.trim() || 'غير محدد';
+      const size = document.getElementById('q-size').value.trim() || 'طلب مفتوح / استفسار';
       if (window.WahatBackend) {
         await WahatBackend.submitLead({ name, phone, city, service, size, lang: 'ar' });
       }
-      const msg = `السلام عليكم أخي عمر،\nالاسم: ${name}\nالهاتف: ${phone}\nالمدينة: ${city}\nالخدمة: ${service}\nالمساحة / الكمية: ${size}`;
-      window.open(`https://wa.me/212635676716?text=${encodeURIComponent(msg)}`, '_blank');
+      if (openWhatsapp) {
+        const msg = `السلام عليكم أخي عمر،\nالاسم: ${name}\nالهاتف: ${phone}\nالمدينة: ${city}\nالخدمة: ${service}\nالتفاصيل / السؤال: ${size}`;
+        window.open(`https://wa.me/212635676716?text=${encodeURIComponent(msg)}`, '_blank');
+      } else {
+        document.getElementById('conf-name').textContent = name;
+        document.getElementById('conf-phone').textContent = phone;
+        form.classList.add('hidden');
+        document.getElementById('quote-success').classList.remove('hidden');
+      }
+    }
+    function resetQuoteForm() {
+      const form = document.getElementById('quote-form');
+      form.reset();
+      form.classList.remove('hidden');
+      document.getElementById('quote-success').classList.add('hidden');
+    }
+    document.getElementById('quote-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      saveRequest(false);
+    });
+    document.getElementById('submit-wa-btn').addEventListener('click', function() {
+      saveRequest(true);
     });
   </script>
 </body>
