@@ -69,6 +69,10 @@ function doPost(e) {
     data.notes || ''
   ]);
 
+  // Optional: Instant email alert to the owner when a new lead arrives
+  // Uncomment and put Omar's Gmail below if desired:
+  // MailApp.sendEmail('omar@gmail.com', 'Nouveau Lead Oasis Zagora: ' + (data.name || ''), 'Tel: ' + (data.phone || '') + '\nVille: ' + (data.city || '') + '\nDemande: ' + (data.service || '') + '\nDetails: ' + (data.size || ''));
+
   return ContentService
     .createTextOutput(JSON.stringify({ ok: true }))
     .setMimeType(ContentService.MimeType.JSON);
