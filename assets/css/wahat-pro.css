@@ -40,7 +40,7 @@ body {
 
 /* Giant Serif Monogram */
 .giant-monogram {
-  font-size: clamp(160px, 22vw, 310px);
+  font-size: clamp(110px, 20vw, 300px);
   line-height: 0.85;
   color: #090D0A;
   user-select: none;
@@ -63,6 +63,11 @@ body {
   transform: translateX(-50%) rotate(-32deg);
   pointer-events: none;
   z-index: 2;
+}
+@media (max-width: 640px) {
+  .slash-frame::after {
+    width: 4px;
+  }
 }
 
 /* Featured Active Green Service Card */
