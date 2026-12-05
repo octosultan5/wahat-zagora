@@ -1,158 +1,74 @@
 /* ==========================================================================
-   WAHAT ZAGORA — ThemeForest Pro / Architectural Botanical Design System
+   WAHAT ZAGORA — Exact Dribbble / Behance Botanical Editorial Design System
    ========================================================================== */
 :root {
-  --oasis-950: #04140D;
-  --oasis-900: #0A2E20;
-  --oasis-800: #124632;
-  --oasis-700: #1B6045;
-  --sahara-400: #E7C882;
-  --sahara-500: #C89B54;
-  --sahara-600: #9F7430;
-  --cream: #F7F4EE;
-  --ink: #111F18;
+  --green-main: #237A37;
+  --green-dark: #165525;
+  --green-deep: #0B2613;
+  --green-soft: #EAF4EC;
+  --marble-bg: #F4F8F4;
+  --ink: #111914;
 }
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body {
-  background-color: var(--cream);
+  background-color: #FFFFFF;
   color: var(--ink);
   overflow-x: hidden;
 }
 
-/* Editorial Gold & Silver Foil */
-.gold-text {
-  background: linear-gradient(135deg, #FFF2C2 0%, #E5B95C 30%, #B8862D 55%, #F6DC93 80%, #9E6E1E 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+/* Sticky Clean White Navbar */
+.nexus-nav {
+  background: rgba(255, 255, 255, 0.97);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(17, 25, 20, 0.08);
+  transition: box-shadow 0.25s ease;
+}
+.nexus-nav.scrolled {
+  box-shadow: 0 10px 30px rgba(17, 25, 20, 0.08);
 }
 
-/* Glass Navbar */
-.pro-nav {
-  background: rgba(4, 20, 13, 0.82);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
-  border-bottom: 1px solid rgba(200, 155, 84, 0.18);
-  transition: background 0.3s ease, box-shadow 0.3s ease;
-}
-.pro-nav.scrolled {
-  background: rgba(4, 20, 13, 0.96);
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
-}
-
-/* Full-bleed Cinema Hero Slider */
-.hero-swiper {
-  width: 100%;
-  height: 88vh;
-  min-height: 620px;
-  max-height: 880px;
-}
-@media (max-width: 640px) {
-  .hero-swiper {
-    height: auto;
-    min-height: 540px;
-    max-height: none;
-  }
-  .hero-swiper .swiper-slide {
-    padding-top: 3.5rem;
-    padding-bottom: 5.5rem;
-  }
-  .pro-swiper-btn {
-    width: 40px;
-    height: 40px;
-  }
-}
-.hero-slide-bg {
-  position: absolute;
-  inset: 0;
+/* Bright Watercolor Marble Hero */
+.botanical-hero {
+  position: relative;
+  background-color: var(--marble-bg);
   background-size: cover;
   background-position: center;
-  transform: scale(1.06);
-  transition: transform 7s cubic-bezier(0.22, 1, 0.36, 1);
-}
-.swiper-slide-active .hero-slide-bg {
-  transform: scale(1);
-}
-.hero-overlay-rtl {
-  background: linear-gradient(90deg, rgba(4,20,13,0.35) 0%, rgba(4,20,13,0.78) 52%, rgba(4,20,13,0.94) 100%);
-}
-.hero-overlay-ltr {
-  background: linear-gradient(270deg, rgba(4,20,13,0.35) 0%, rgba(4,20,13,0.78) 52%, rgba(4,20,13,0.94) 100%);
 }
 
-/* Infinite Marquee */
-.marquee-track {
-  display: flex;
-  width: max-content;
-  animation: marqueeScroll 32s linear infinite;
-}
-.marquee-track:hover { animation-play-state: paused; }
-@keyframes marqueeScroll {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
-}
-[dir="rtl"] .marquee-track {
-  animation: marqueeScrollRtl 32s linear infinite;
-}
-@keyframes marqueeScrollRtl {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(50%); }
+/* Giant Serif Monogram */
+.giant-monogram {
+  font-size: clamp(160px, 22vw, 310px);
+  line-height: 0.85;
+  color: #090D0A;
+  user-select: none;
+  filter: drop-shadow(0 20px 30px rgba(17, 25, 20, 0.14));
 }
 
-/* Architectural Service Card */
-.service-arch-card {
+/* Signature Diagonal White Slash on Photos (Matches Reference!) */
+.slash-frame {
   position: relative;
-  background: #FFFFFF;
-  border: 1px solid rgba(10, 46, 32, 0.1);
-  transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  overflow: hidden;
 }
-.service-arch-card::before {
+.slash-frame::after {
   content: '';
   position: absolute;
-  top: 0; left: 0; right: 0;
-  height: 3px;
-  background: linear-gradient(90deg, var(--sahara-500), var(--oasis-700));
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform 0.4s ease;
-}
-.service-arch-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 24px 50px -15px rgba(10, 46, 32, 0.16);
-  border-color: rgba(200, 155, 84, 0.45);
-}
-.service-arch-card:hover::before { transform: scaleX(1); }
-
-/* Catalog Card Zoom */
-.catalog-card img {
-  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
-}
-.catalog-card:hover img {
-  transform: scale(1.07);
-}
-.filter-tab.active {
-  background-color: var(--oasis-900);
-  color: #FFFFFF;
-  border-color: var(--oasis-900);
+  top: -15%;
+  left: 50%;
+  width: 6px;
+  height: 130%;
+  background: #FFFFFF;
+  transform: translateX(-50%) rotate(-32deg);
+  pointer-events: none;
+  z-index: 2;
 }
 
-/* Swiper Custom Nav */
-.pro-swiper-btn {
-  width: 46px; height: 46px;
-  border-radius: 9999px;
-  border: 1px solid rgba(255,255,255,0.28);
-  background: rgba(4, 20, 13, 0.55);
-  backdrop-filter: blur(8px);
+/* Featured Active Green Service Card */
+.service-card-featured {
+  background-color: var(--green-main);
   color: #FFFFFF;
-  display: inline-flex; align-items: center; justify-content: center;
-  cursor: pointer;
-  transition: all 0.25s ease;
-}
-.pro-swiper-btn:hover {
-  background: var(--sahara-500);
-  border-color: var(--sahara-500);
-  color: var(--oasis-950);
 }
 
 /* Lightbox */
@@ -164,4 +80,11 @@ body {
 #pro-lightbox.open {
   opacity: 1;
   pointer-events: auto;
+}
+
+/* Catalog Filter Tabs */
+.filter-tab.active {
+  background-color: var(--green-main);
+  color: #FFFFFF;
+  border-color: var(--green-main);
 }
